@@ -9,15 +9,15 @@
     "warning": "Muse Space is the canonical source. This repository may lag the live Space build; do not overwrite a newer Space export with this snapshot."
   },
   "export": {
-    "exported_at": "2026-12-28T18:14:13.582172+11:00",
-    "git_commit": "0f04c5bfd353dd3c68a58b7829a6209c467fa0f2",
+    "exported_at": "2026-12-28T18:50:35.999318+11:00",
+    "git_commit": "7becde313ec8d502e98d3ccd73d997411f14d0d5",
     "source_ref": "main",
-    "export_notes": "Fresh Space export build sc-2026.12.28-audit1 synced via GitHub web upload (SSH pack + API 413 on 5.7MB)."
+    "export_notes": "Space export builds sc-2026.12.28-qw1 + mp1 (Manus quick wins, Grok medium). index.html via GitHub web upload."
   },
   "artifact": {
     "entrypoint": "index.html",
-    "index_html_sha256": "2b6630dd945d9d9edb131255231271e187ca56058cbcb994f2a4c2daa4bff990",
-    "index_html_bytes": 5709089,
+    "index_html_sha256": "24c90eab87b7e8668e5d021d7f70e38e10a97a91e7ae430d5b0107195cd43c25",
+    "index_html_bytes": 5824605,
     "self_contained": true
   },
   "runtime": {
