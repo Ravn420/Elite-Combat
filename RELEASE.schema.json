@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Ravn420/Elite-Combat/blob/main/RELEASE.schema.json",
+  "title": "Elite Combat release metadata",
+  "description": "Release metadata for a Muse Space export synchronized to the Elite Combat repository.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "status",
+    "project",
+    "canonical_source",
+    "export",
+    "artifact",
+    "runtime",
+    "feature_manifest",
+    "verification"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "candidate", "released", "stale"]
+    },
+    "project": {
+      "type": "string",
+      "const": "Elite Combat"
+    },
+    "canonical_source": {
+      "type": "object",
+      "required": ["platform", "slug", "warning"],
+      "additionalProperties": false,
+      "properties": {
+        "platform": {
+          "type": "string",
+          "const": "Muse Space"
+        },
+        "slug": {
+          "type": "string",
+          "const": "starcombat-clone"
+        },
+        "url": {
+          "type": ["string", "null"],
+          "format": "uri"
+        },
+        "warning": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "export": {
+      "type": "object",
+      "required": ["exported_at", "git_commit"],
+      "additionalProperties": false,
+      "properties": {
+        "exported_at": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "git_commit": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "source_ref": {
+          "type": ["string", "null"]
+        },
+        "export_notes": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "required": [
+        "entrypoint",
+        "index_html_sha256",
+        "index_html_bytes",
+        "self_contained"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "entrypoint": {
+          "type": "string",
+          "const": "index.html"
+        },
+        "index_html_sha256": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "index_html_bytes": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "self_contained": {
+          "type": "boolean"
+        }
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "required": ["three_js", "browser_storage_key"],
+      "additionalProperties": false,
+      "properties": {
+        "three_js": {
+          "type": "string",
+          "const": "r186"
+        },
+        "browser_storage_key": {
+          "type": "string",
+          "const": "starcombat-clone:v1:progress"
+        },
+        "supported_entrypoint": {
+          "type": "string",
+          "const": "index.html"
+        }
+      }
+    },
+    "feature_manifest": {
+      "type": "object",
+      "required": [
+        "landscape",
+        "third_person",
+        "samsung_galaxy_s25_target",
+        "hangar_and_upgrades",
+        "eight_selectable_ships",
+        "multiple_weapons_and_missiles",
+        "ai_battles",
+        "public_10v10_pvp",
+        "host_authoritative_match",
+        "graphics_tiers",
+        "local_storage_progress"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "landscape": { "type": "boolean" },
+        "third_person": { "type": "boolean" },
+        "samsung_galaxy_s25_target": { "type": "boolean" },
+        "hangar_and_upgrades": { "type": "boolean" },
+        "eight_selectable_ships": { "type": "boolean" },
+        "multiple_weapons_and_missiles": { "type": "boolean" },
+        "ai_battles": { "type": "boolean" },
+        "public_10v10_pvp": { "type": "boolean" },
+        "host_authoritative_match": { "type": "boolean" },
+        "graphics_tiers": { "type": "boolean" },
+        "local_storage_progress": { "type": "boolean" }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "static_repository_audit",
+        "browser_boot",
+        "launch_to_battle",
+        "physical_samsung_galaxy_s25",
+        "sustained_device_performance",
+        "multi_touch",
+        "two_device_pvp",
+        "full_10v10_pvp"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "static_repository_audit": {
+          "type": "string",
+          "enum": ["verified", "not_verified"]
+        },
+        "browser_boot": {
+          "type": "string",
+          "enum": ["verified", "not_verified"]
+        },
+        "launch_to_battle": {
+          "type": "string",
+          "enum": ["verified", "not_verified"]
+        },
+        "physical_samsung_galaxy_s25": {
+          "type": "string",
+          "enum": ["verified", "not_verified"]
+        },
+        "sustained_device_performance": {
+          "type": "string",
+          "enum": ["verified", "not_verified"]
+        },
+        "multi_touch": {
+          "type": "string",
+          "enum": ["verified", "not_verified"]
+        },
+        "two_device_pvp": {
+          "type": "string",
+          "enum": ["verified", "not_verified"]
+        },
+        "full_10v10_pvp": {
+          "type": "string",
+          "enum": ["verified", "not_verified"]
+        },
+        "notes": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "stale_build_warning": {
+      "type": "string",
+      "minLength": 1
+    },
+    "license_status": {
+      "type": "string",
+      "enum": [
+        "unlicensed_pending_owner_decision",
+        "all_rights_reserved",
+        "mit"
+      ]
+    }
+  }
+}

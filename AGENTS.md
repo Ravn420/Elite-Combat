@@ -77,3 +77,28 @@ return the whole file. Work section by section:
 - No console errors on boot; `node --check` clean on extracted JS.
 - State plainly what you did not verify: real S25 frame rate, 4K
   look, multi-touch, and two-device PvP need Jay's phone.
+
+## Release and Space synchronization
+
+- Muse Space is the canonical source for the live project. The canonical Muse Space slug is `starcombat-clone`.
+- Before changing the repository, determine whether the requested base is the live Space build or the repository snapshot.
+- Never overwrite a newer Space build with an older repository file.
+- A Space-to-repository release must export the current build, replace `index.html`, compute the exact SHA-256 and byte count, update `RELEASE.json`, and record the source commit after the export is committed.
+- `RELEASE.json` is descriptive metadata, not proof of runtime behavior. Do not infer a release version from the in-game save-migration field.
+- Keep release version, export timestamp, download URL, release notes, and device-test results `null` or `not_verified` until they are supplied or actually verified.
+- The build ID is the exact `export.git_commit` in `RELEASE.json`, paired with `artifact.index_html_sha256`. A release is not synchronized until both identify the checked-in `index.html`.
+- Do not claim that a repository commit is current merely because it passes static CI. Static CI does not prove browser boot, WebGL initialization, Launch-to-battle, S25 performance, multi-touch, or PvP interoperability.
+- After a fresh Space export, run the repository checks and separately record browser and physical-device verification results.
+
+## Network hardening
+
+- Keep the approved external-origin list intentionally narrow. Current approved origins are `fonts.googleapis.com`, `fonts.gstatic.com`, `broker.emqx.io`, `broker.hivemq.com`, and `test.mosquitto.org`.
+- Do not add a new CDN, analytics endpoint, telemetry service, remote script, image host, font host, or broker without updating the allowlist, documenting the reason, and reviewing its privacy and license implications.
+- Load remote resources over HTTPS or secure WebSockets only. Do not add plaintext HTTP or `ws://` endpoints.
+- Never commit API keys, access tokens, private keys, credentials, personal data, or broker secrets.
+- Treat public MQTT brokers as untrusted third-party infrastructure. Do not publish passwords, private identifiers, sensitive payloads, or unnecessary player data.
+- Keep lobby and pilot-name handling escaped and bounded. Do not interpolate network-provided text into HTML without sanitization.
+- Preserve host-authoritative validation for gameplay state. Guests must not be treated as trusted authorities for damage, score, pickups, timers, or match outcomes.
+- Treat WebRTC signaling and MQTT messages as attacker-controlled input. Validate message type, size, sender, lobby identity, and rate before acting on a message.
+- Do not describe public-broker PvP as secure, private, guaranteed, or production-reliable. Document NAT, firewall, broker-outage, host-leave, and browser-policy limitations.
+- Any future backend or relay must have an explicit origin, authentication, abuse-control, privacy, retention, and shutdown plan before being added to the build.

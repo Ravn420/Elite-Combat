@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "status": "current",
+  "project": "Elite Combat",
+  "canonical_source": {
+    "platform": "Muse Space",
+    "slug": "starcombat-clone",
+    "url": null,
+    "warning": "Muse Space is the canonical source. This repository may lag the live Space build; do not overwrite a newer Space export with this snapshot."
+  },
+  "export": {
+    "exported_at": "2026-12-28T18:14:13.582172+11:00",
+    "git_commit": null,
+    "source_ref": "main",
+    "export_notes": "Fresh Space export after audit-fix swarm build sc-2026.12.28-audit1. git_commit filled in follow-up commit."
+  },
+  "artifact": {
+    "entrypoint": "index.html",
+    "index_html_sha256": "2b6630dd945d9d9edb131255231271e187ca56058cbcb994f2a4c2daa4bff990",
+    "index_html_bytes": 5709089,
+    "self_contained": true
+  },
+  "runtime": {
+    "three_js": "r186",
+    "browser_storage_key": "starcombat-clone:v1:progress",
+    "supported_entrypoint": "index.html"
+  },
+  "feature_manifest": {
+    "landscape": true,
+    "third_person": true,
+    "samsung_galaxy_s25_target": true,
+    "hangar_and_upgrades": true,
+    "eight_selectable_ships": true,
+    "multiple_weapons_and_missiles": true,
+    "ai_battles": true,
+    "public_10v10_pvp": true,
+    "host_authoritative_match": true,
+    "graphics_tiers": true,
+    "local_storage_progress": true
+  },
+  "verification": {
+    "static_repository_audit": "verified",
+    "browser_boot": "not_verified",
+    "launch_to_battle": "not_verified",
+    "physical_samsung_galaxy_s25": "not_verified",
+    "sustained_device_performance": "not_verified",
+    "multi_touch": "not_verified",
+    "two_device_pvp": "not_verified",
+    "full_10v10_pvp": "not_verified",
+    "notes": [
+      "Static repository inspection does not prove browser, WebGL, device, performance, or network behavior.",
+      "The current repository contains no dated physical-device test record."
+    ]
+  },
+  "stale_build_warning": "Refresh RELEASE.json after every Space-to-repository export.",
+  "license_status": "all_rights_reserved_pending_owner_decision"
+}
