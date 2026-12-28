@@ -1,6 +1,7 @@
 # AGENTS.md — Elite Combat (StarCombat Clone)
 
-Instructions for external AI agents (Devin, Manus, Grok, CrewAI, Venice,
+Instructions for external AI agents (Devin, Manus, Grok, NVIDIA NIM,
+CrewAI, Venice,
 or any other) working in this repository.
 
 ## What this is
@@ -21,12 +22,22 @@ from a stale base.
 - This repo is public: any agent may read/clone it without credentials.
 - Write access is PR-only. Never push to `main`, never force-push
   anything except your own task branch after a rebase.
-- Agents without GitHub write access (Manus, Grok, Venice): return a
-  patch or changed sections to Jay/Muse, who commits them on an
+- Agents without GitHub write access (Manus, Grok, NVIDIA NIM,
+  Venice): return a patch or changed sections to Jay/Muse, who commits them on an
   agent branch and opens the PR. Do not ask for or accept a GitHub
   token, SSH key, or password in a task brief.
 - Devin: work through the Devin GitHub integration if connected;
   branch + PR, same rules as everyone else.
+- NVIDIA NIM (hosted model catalog, e.g. Nemotron): no repo, browsing,
+  or file access. Jay/Muse feeds you the relevant sections in the
+  brief; return analysis, a spec, or complete replacement code/a precise
+  diff with enough context to apply unambiguously, and Muse applies it
+  on an `agent/nim-<task>` branch and opens the PR. Default model is
+  `nvidia/nemotron-3.5-lightning-30b-a3b`;
+  `nvidia/nemotron-3-ultra-550b-a55b` is for hard reasoning. Short tasks
+  use no-thinking mode; reasoning tasks need a generous token cap or
+  thinking consumes the whole answer. Never ask for or accept an NVIDIA
+  API key in a brief.
 
 ## Working in a single huge file
 
