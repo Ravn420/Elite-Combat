@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#020610">
+<meta name="description" content="StarCombat Clone — landscape third-person space combat: 8 ships, upgrade hangar, 10v10 online PvP.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="StarCombat">
+<link rel="manifest" href="data:application/octet-stream;base64,ewogIm5hbWUiOiAiU3RhckNvbWJhdCBDbG9uZSIsCiAic2hvcnRfbmFtZSI6ICJTdGFyQ29tYmF0IiwKICJkZXNjcmlwdGlvbiI6ICJMYW5kc2NhcGUgdGhpcmQtcGVyc29uIHNwYWNlIGNvbWJhdDogOCBzaGlwcywgdXBncmFkZSBoYW5nYXIsIDEwdjEwIG9ubGluZSBQdlAuIiwKICJpZCI6ICIuLi8iLAogInN0YXJ0X3VybCI6ICIuLi8iLAogInNjb3BlIjogIi4uLyIsCiAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICJvcmllbnRhdGlvbiI6ICJsYW5kc2NhcGUiLAogImJhY2tncm91bmRfY29sb3IiOiAiIzAyMDYxMCIsCiAidGhlbWVfY29sb3IiOiAiIzAyMDYxMCIsCiAiaWNvbnMiOiBbCiAgewogICAic3JjIjogImljb24tMTkyLnBuZyIsCiAgICJzaXplcyI6ICIxOTJ4MTkyIiwKICAgInR5cGUiOiAiaW1hZ2UvcG5nIiwKICAgInB1cnBvc2UiOiAiYW55IgogIH0sCiAgewogICAic3JjIjogImljb24tNTEyLnBuZyIsCiAgICJzaXplcyI6ICI1MTJ4NTEyIiwKICAgInR5cGUiOiAiaW1hZ2UvcG5nIiwKICAgInB1cnBvc2UiOiAiYW55IgogIH0sCiAgewogICAic3JjIjogImljb24tNTEyLnBuZyIsCiAgICJzaXplcyI6ICI1MTJ4NTEyIiwKICAgInR5cGUiOiAiaW1hZ2UvcG5nIiwKICAgInB1cnBvc2UiOiAibWFza2FibGUiCiAgfQogXQp9Cg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
 <link rel="icon" href="data:,">
 <title>StarCombat Clone</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2152,6 +2160,35 @@ body.cbCues .bracket.ally .hp div{background:#00b7eb}
 body.cbCues .bracket.offscreen{background:#ff8c00}
 body.cbCues .bracket.offscreen.ally{background:#00b7eb}
 body.reducedFlash #dmgFlash{display:none!important}
+/* quick wins: accessibility + PvP gate + contrast-safe HUD */
+.qwSrOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+@media (pointer:coarse){
+  /* 48px minimum touch targets (Manus a11y contract) */
+  #hangar button,.overlay button,#pvpGate button,#coachOverlay button{min-height:48px}
+  #hangarTabs button{min-height:48px;min-width:48px}
+  .seg button{min-height:48px;min-width:48px}
+  #hangarDiscs button,#creditPlus,.panelHideBtn{min-width:48px;min-height:48px}
+  .lobbyRow button{min-height:48px;min-width:64px}
+}
+body.hudContrast #hud,body.hudContrast #touchUI{color:#fff}
+body.hudContrast #hud *,body.hudContrast #touchUI *{text-shadow:0 0 3px #000,0 1px 3px #000,0 0 8px rgba(0,0,0,.85)}
+body.hudContrast .bracket{border-color:#ffe600!important;border-width:3px}
+body.hudContrast .bracket.ally{border-color:#00e5ff!important}
+body.hudContrast .bracket.locked{border-color:#ff9100!important;border-width:4px}
+body.hudContrast #touchUI button{background:rgba(0,0,0,.62)!important;color:#fff!important;border:2px solid rgba(255,255,255,.85)!important}
+body.reducedMotion *,body.reducedMotion *::before,body.reducedMotion *::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+#pvpGate{border:1px solid rgba(120,180,220,.4);background:rgba(6,18,34,.72);padding:10px 12px;margin:0 0 10px}
+#pvpGateList{list-style:none;margin:6px 0;padding:0}
+.gateRow{display:flex;gap:10px;align-items:flex-start;padding:6px 8px;margin:0 0 5px;border:1px solid rgba(120,180,220,.22);background:rgba(10,26,46,.55)}
+.gateRow>span:first-child{font-weight:900;font-size:17px;line-height:1.2;min-width:20px;text-align:center}
+.gateRow b{display:block;font-size:14px}
+.gateRow small{color:var(--muted);font-size:12.5px;line-height:1.35}
+.gate-pass>span:first-child{color:#4dff9d}
+.gate-warn>span:first-child{color:#ffd166}
+.gate-fail{border-color:rgba(255,90,90,.55)}
+.gate-fail>span:first-child{color:#ff6b6b}
+.gate-pending>span:first-child{color:var(--cyan)}
 #hud{font-size:calc(16px * var(--hud-scale,1))}
 #hud .tag,#hud .dist{font-size:calc(11px * var(--hud-scale,1))!important}
 #coachOverlay{position:absolute;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;
@@ -2178,6 +2215,44 @@ body.reducedFlash #dmgFlash{display:none!important}
   color:var(--ink);font-family:Orbitron,sans-serif;font-size:11px;letter-spacing:.08em}
 .saveTools .saveBtnRow button.armed{background:linear-gradient(180deg,#e84855,#a31325);color:#fff}
 #creditBreakdown .verify{color:#9fe8b0}
+
+/* medium phase 7-12: combat feel, departure panel, remapping */
+#mpHit{position:absolute;left:50%;top:calc(50% - 58px);transform:translate(-50%,-50%) scale(.8);font-family:Orbitron,sans-serif;font-weight:900;font-size:19px;color:#fff;text-shadow:0 0 8px #000,0 2px 3px #000;opacity:0;transition:opacity .12s,transform .12s;pointer-events:none;white-space:nowrap}
+#mpHit.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
+#mpHit.shield{color:#bfefff}#mpHit.hull{color:#ffd9ae}
+#mpHit.heavy{font-size:25px}#mpHit.kill{color:#ffe600;font-size:27px}
+#mpShieldDir{position:absolute;left:50%;top:calc(50% + 92px);transform:translateX(-50%);font-family:Orbitron,sans-serif;font-weight:700;font-size:14px;letter-spacing:.08em;color:#fff;background:rgba(2,12,24,.72);border:1px solid rgba(120,180,220,.5);padding:3px 12px;opacity:0;transition:opacity .15s;pointer-events:none;white-space:nowrap;max-width:94%}
+#mpShieldDir.show{opacity:1}
+#mpShieldDir.hull{border-color:#ffb35c}
+#mpMissileWarn{position:absolute;left:50%;top:calc(64px + var(--sa-t));transform:translateX(-50%);font-family:Orbitron,sans-serif;font-weight:900;font-size:15px;letter-spacing:.06em;color:#fff;background:rgba(60,6,12,.78);border:2px dashed #ff6b78;padding:6px 14px;opacity:0;transition:opacity .12s;pointer-events:none;white-space:nowrap;max-width:96%;overflow:hidden;text-overflow:ellipsis}
+#mpMissileWarn.show{opacity:1}
+#mpMissileWarn.urgent{border-style:solid;background:rgba(120,8,18,.88);animation:mpWarnPulse .45s ease-in-out infinite alternate}
+@keyframes mpWarnPulse{from{transform:translateX(-50%) scale(1)}to{transform:translateX(-50%) scale(1.06)}}
+body.reducedMotion #mpMissileWarn.urgent{animation:none}
+#mpKill{position:absolute;left:50%;top:calc(50% - 104px);transform:translate(-50%,-50%);font-family:Orbitron,sans-serif;font-weight:900;font-size:21px;letter-spacing:.1em;color:#ffe600;text-shadow:0 0 10px #000,0 2px 3px #000;opacity:0;transition:opacity .15s;pointer-events:none;white-space:nowrap}
+#mpKill.show{opacity:1}
+#mpCharge{position:absolute;left:50%;top:calc(50% + 40px);transform:translateX(-50%);width:118px;height:16px;opacity:0;pointer-events:none;text-align:center}
+#mpCharge.show{opacity:1}
+#mpCharge i{display:block;height:5px;width:0;background:linear-gradient(90deg,#1b7fb8,var(--cyan));border:1px solid rgba(120,180,220,.5)}
+#mpCharge.ready i{background:linear-gradient(90deg,#2fe08a,#b6ffd9)}
+#mpCharge.vent i{background:#ff9a3c}
+#mpCharge span{display:block;font-size:9.5px;font-weight:700;letter-spacing:.18em;color:var(--muted);text-shadow:0 1px 3px #000;margin-top:2px}
+#mpDesync{position:absolute;left:50%;top:calc(108px + var(--sa-t));transform:translateX(-50%);max-width:min(640px,94%);font-size:14.5px;font-weight:700;color:#fff;background:rgba(50,32,2,.85);border:2px solid #ffd166;padding:7px 14px;text-align:center;opacity:0;transition:opacity .15s;pointer-events:none}
+#mpDesync.show{opacity:1}
+#mpDeparture{position:absolute;inset:0;z-index:95;display:flex;align-items:center;justify-content:center;background:rgba(1,6,14,.62);pointer-events:auto;padding:16px}
+#mpDeparture.hidden{display:none!important}
+.mpBindRow{display:grid;grid-template-columns:1fr auto auto;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid rgba(120,180,220,.14);font-size:14.5px}
+.mpBindRow span{min-width:0}
+.mpBindRow small{display:block;color:var(--muted);font-size:11.5px}
+.mpBindRow button{min-height:40px;padding:5px 10px;border:1px solid rgba(120,180,220,.45);background:rgba(16,40,66,.5);color:var(--ink);font-family:Orbitron,sans-serif;font-size:11px;letter-spacing:.05em;white-space:nowrap}
+.mpBindRow button:hover{background:rgba(24,62,98,.65)}
+@media (max-width:640px){
+  #mpMissileWarn{font-size:12.5px;top:calc(96px + var(--sa-t))}
+  #mpDesync{top:calc(136px + var(--sa-t));font-size:13px}
+  #mpKill{font-size:17px}
+  .mpBindRow{grid-template-columns:1fr auto auto;font-size:13.5px}
+  .mpBindRow button{padding:5px 7px;font-size:10px}
+}
 </style>
 </head>
 <body>
@@ -2659,7 +2734,7 @@ function defaultProgress(){
       paint:0,trail:0,decal:0},
     tab:"ship",gfx:null,ships:{},weapons:{},pilotName:"Pilot",pvpFill:1,
     presets:[null,null,null],
-    settings:{gyro:0,stick:112,sens:1,deadzone:0.08,thrSens:1,audMaster:0.9,audMusic:0.5,audSfx:0.9,audVoice:0.9,audMute:0,lefty:0,autofire:1,radar:0,lead:1,haptics:1,perf:"120",cbCues:0,hudText:100,reducedFlash:0,devMode:0,coachSeen:0,battleHintsSeen:0,settingsMode:"simple",
+    settings:{gyro:0,stick:112,sens:1,deadzone:0.08,thrSens:1,audMaster:0.9,audMusic:0.5,audSfx:0.9,audVoice:0.9,audMute:0,lefty:0,autofire:1,radar:0,lead:1,haptics:1,perf:"120",cbCues:0,hudText:100,reducedFlash:0,hudContrast:0,reducedMotion:0,bench:0,devMode:0,coachSeen:0,battleHintsSeen:0,settingsMode:"simple",padDeadzone:0.18,bindings:null,
       graphics:null},
     contracts:{day:"",prog:[0,0,0],done:[0,0,0]},
     season:{xp:0,claimed:0},achievements:{},shipStats:{},weaponStats:{},
@@ -2691,16 +2766,23 @@ var GFX_PRESET_DEFAULTS={
   saver:{preset:"saver",async:1,safeLaunch:1,resScale:62,dynamicRes:1,targetFps:90,
     fpsCap:120,vsync:1,aa:"msaa",shadows:"off",texture:"low",effects:"off",
     bloom:0,ao:"off",reflections:"off",particles:"low",motionBlur:0,toneMapping:"aces",shipDetail:"low",upscaling:"fsr",renderer:"webgl2",shadowFilter:"pcf",volumetrics:"off",
-    dof:0,hdr:0,fov:66,brightness:100,gamma:100,fpsCounter:1}
+    dof:0,hdr:0,fov:66,brightness:100,gamma:100,fpsCounter:1},
+  sustainable:{preset:"sustainable",async:1,safeLaunch:1,resScale:85,
+    dynamicRes:1,targetFps:60,fpsCap:60,vsync:1,aa:"taa",
+    shadows:"medium",texture:"medium",effects:"medium",bloom:100,
+    ao:"low",reflections:"low",particles:"medium",motionBlur:70,
+    toneMapping:"agx",shipDetail:"high",upscaling:"fsr",
+    renderer:"webgl2",shadowFilter:"pcf",volumetrics:"standard",
+    dof:0,hdr:1,fov:66,brightness:100,gamma:100,fpsCounter:1}
 };
 function defaultGraphics(preset){
   var d=GFX_PRESET_DEFAULTS[preset]||GFX_PRESET_DEFAULTS.uhd,o={};
   Object.keys(d).forEach(function(k){o[k]=d[k];});
   /* lighting overhaul: quality mapped to the graphics tiers */
   o.lighting={uhd:"cinematic",ultra:"high",balanced:"balanced",
-    saver:"performance"}[preset]||"high";
+    sustainable:"balanced",saver:"performance"}[preset]||"high";
   o.environment=o.lighting;
-  o.autoExposure=preset==="saver"?0:1;
+  o.autoExposure=preset==="saver"?0:1; /* sustainable keeps it (cheap) */
   o.lensEffects=(preset==="uhd"||preset==="ultra")?1:0;
   /* visual-wins phase: fused grading + camera feel, persisted */
   o.colorGrade=1;
@@ -2710,7 +2792,7 @@ function defaultGraphics(preset){
   return o;
 }
 function sanitizeGraphics(raw,basePreset){
-  var preset=raw&&["uhd","ultra","balanced","saver","custom"].indexOf(raw.preset)>=0?
+  var preset=raw&&["uhd","ultra","balanced","saver","sustainable","custom"].indexOf(raw.preset)>=0?
     raw.preset:(GFX_PRESET_DEFAULTS[basePreset]?basePreset:"uhd");
   var o=defaultGraphics(preset==="custom"?basePreset:preset);
   if(!raw||typeof raw!=="object"){o.preset=preset; return o;}
@@ -2800,7 +2882,24 @@ function sanitizeProgress(raw){
     p.settings.coachSeen=cleanInt(st.coachSeen,0,1,0);
     p.settings.battleHintsSeen=cleanInt(st.battleHintsSeen,0,1,0);
     p.settings.hudText=cleanInt(st.hudText,80,150,100);
+    p.settings.hudContrast=cleanInt(st.hudContrast,0,1,0);
+    p.settings.reducedMotion=cleanInt(st.reducedMotion,0,1,0);
+    p.settings.bench=cleanInt(st.bench,0,1,0);
     if(st.settingsMode==="simple"||st.settingsMode==="advanced")p.settings.settingsMode=st.settingsMode;
+    p.settings.padDeadzone=clamp(Number(st.padDeadzone),0.05,0.4);
+    if(!isFinite(p.settings.padDeadzone))p.settings.padDeadzone=0.18;
+    p.settings.bindings=null;
+    if(st.bindings&&typeof st.bindings==="object"){
+      var _bind={};
+      Object.keys(st.bindings).slice(0,32).forEach(function(k){
+        var v=st.bindings[k];
+        if(!v||typeof v!=="object")return;
+        var key=typeof v.key==="string"?v.key.toLowerCase().slice(0,16):"";
+        var pad=cleanInt(v.pad,-1,17,-1);
+        if(key||pad>=0)_bind[String(k).slice(0,24)]={key:key,pad:pad};
+      });
+      p.settings.bindings=_bind;
+    }
   }
   if(raw.contracts&&typeof raw.contracts==="object"){
     p.contracts.day=String(raw.contracts.day||"").slice(0,12);
@@ -3433,7 +3532,15 @@ var GFX_MODES={
             texSky:2048,texPlanet:2048,targetFps:60},
   saver:   {label:"Saver",   bloom:0,shadow:0,   maxPx:1150000,maxPxHangar:1150000,
             taa:false,ao:0.0, ssr:0.0, vol:0.0, volSteps:0,  sharpen:0.25, motion:0.0,
-            texSky:2048,texPlanet:1024,targetFps:90}
+            texSky:2048,texPlanet:1024,targetFps:90},
+  /* Sustainable: explicit steady-60 profile separate from Ultra+.
+     Starts near Balanced+ (SSR/volumetrics/GTAO present) and sheds
+     effects in a fixed order under sustained load (qwApplySustain)
+     before render scale or fps cap are touched. */
+  sustainable:{label:"Sustainable",bloom:4,shadow:1024,maxPx:1900000,
+            maxPxHangar:2600000,taa:true,ao:0.75,ssr:0.5,vol:0.6,
+            volSteps:7,sharpen:0.42,motion:0.6,texSky:2048,
+            texPlanet:2048,targetFps:60}
 };
 function inBattleMode(){
   return typeof mode==="string"&&(mode==="battle"||mode==="launching"||
@@ -3517,6 +3624,8 @@ function applyStretchGfx(o,modeKey){
   o.environment=ENV_TIERS[g.environment]?g.environment:"high";
   o.envDensity=et.density; o.starMul=et.stars; o.nebMul=et.neb;
   o.dustMul=et.dust; o.propMul=et.props;
+  /* QW3: Sustainable ordered-degradation ladder overrides last */
+  if(typeof qwApplySustain==="function")o=qwApplySustain(o,modeKey);
   return o;
 }
 function effectiveGfx(modeKey,useCustom){
@@ -3646,7 +3755,8 @@ function applyShipDetail(mat,seed){
 }
 
 function particleFraction(){
-  return {off:0,low:0.35,medium:0.6,high:0.85,ultra:1}[gfxSettings().particles];
+  return {off:0,low:0.35,medium:0.6,high:0.85,ultra:1}[gfxSettings().particles]*
+    (typeof qwFxDensity==="function"?qwFxDensity():1);
 }
 /* Resolution cap in CSS-pixel-ratio units. Battle targets the panel's
    native resolution (scale 1.0 x devicePixelRatio = 2340x1080 on an S25);
@@ -8344,6 +8454,25 @@ function updateShipVisuals(mesh,bank,boosting,dt,phase){
   }
   if(u.gear)u.gear.visible=!!u.isPreview;
   var glowMul=(u.glowMul||1)*(1+(u.buyPulse||0)*1.5);
+  /* QW2 combat-distance readability: as a ship shrinks on screen its
+     engine glow, nav/strobe lights, team trim and (Falcon) baked
+     emissive ramp up so silhouette + heading + damage state stay
+     readable at battle distance. Mesh/maps unchanged; near/hangar
+     look is untouched (factor 0). */
+  var qwRead=0;
+  if(!u.isPreview&&typeof mode!=="undefined"&&mode==="battle"){
+    var qwFrac=screenHeightFrac(mesh.position,(u.span||15)*0.5);
+    qwRead=clamp((0.16-qwFrac)/0.13,0,1);
+  }
+  if(u.falconMesh&&u.hullMat&&u.hullMat.emissiveIntensity!==undefined){
+    var qwDmg=(u.hullFrac!==undefined&&u.hullFrac<0.35)?
+      0.25+0.2*Math.sin(clockT*6+(phase||0)*4):0;
+    u.hullMat.emissiveIntensity=0.55+qwRead*0.5+qwDmg;
+  }
+  if(u.teamMat){if(qwRead<0.01)u.qwTeamBase=u.teamMat.emissiveIntensity;
+    u.teamMat.emissiveIntensity=(u.qwTeamBase||1.1)+qwRead*0.9;}
+  if(u.accentMat){if(qwRead<0.01)u.qwAccentBase=u.accentMat.emissiveIntensity;
+    u.accentMat.emissiveIntensity=(u.qwAccentBase||0)+qwRead*0.55;}
   /* plume length follows throttle, stretches under boost, and
      sputters when the hull is critical */
   var thrVis=u.throttleVis===undefined?0.75:u.throttleVis;
@@ -8360,7 +8489,7 @@ function updateShipVisuals(mesh,bank,boosting,dt,phase){
   });
   u.glows.forEach(function(g){
     var s=(boosting?2.4:1.45)*(0.6+0.55*thrVis)*glowMul*(g.userData.k||1)*
-      critFlick; g.scale.set(s,s,1);});
+      critFlick*(1+qwRead*1.15); g.scale.set(s,s,1);});
   if(u.exhaustHalos)u.exhaustHalos.forEach(function(h){
     var hs=(h.userData.base||3)*(boosting?1.45:1)*Math.min(glowMul,1.5);
     h.scale.set(hs,hs,1);
@@ -8411,7 +8540,9 @@ function updateShipVisuals(mesh,bank,boosting,dt,phase){
   }
   var blink=Math.sin(clockT*3.4+(phase||0))>0.25;
   u.navLights.forEach(function(n){
-    n.s.material.opacity=(n.side<0?blink:!blink)?0.95:0.14;
+    n.s.material.opacity=(n.side<0?blink:!blink)?0.95:0.14+qwRead*0.4;
+    if(!n.s.userData.qwBase)n.s.userData.qwBase=n.s.scale.x||0.85;
+    var qwNs=n.s.userData.qwBase*(1+qwRead*0.9); n.s.scale.set(qwNs,qwNs,1);
   });
   var strobeT=(clockT*0.9+(phase||0)*0.13)%1;
   u.strobe.material.opacity=(strobeT<0.045||(strobeT>0.11&&strobeT<0.155))?1:0;
@@ -8420,7 +8551,8 @@ function updateShipVisuals(mesh,bank,boosting,dt,phase){
   u.shieldBreakT=Math.min(9,(u.shieldBreakT===undefined?9:u.shieldBreakT)+dt*1.5);
   u.shieldRechargeT=Math.min(9,(u.shieldRechargeT===undefined?9:u.shieldRechargeT)+dt*0.95);
   var su2=u.shield.material.uniforms;
-  su2.uFlash.value=u.shieldFlash;
+  su2.uFlash.value=Math.max(u.shieldFlash,
+    u.shield.visible?qwRead*0.3:0); /* shield readable at range */
   su2.uHitT.value=u.shieldHitT;
   su2.uBreak.value=u.shieldBreakT;
   su2.uRecharge.value=u.shieldRechargeT;
@@ -10205,6 +10337,8 @@ function showBanner(main,sub){
 }
 function feed(html,localOnly){
   if(typeof netSanitizeFeed==="function")html=netSanitizeFeed(html);
+  if(typeof qwAnnounce==="function")
+    qwAnnounce(html.replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim());
   if(!localOnly&&typeof netOnFeed==="function")netOnFeed(html);
   var d=document.createElement("div"); d.innerHTML=html;
   var kf=$("killFeed"); kf.appendChild(d);
@@ -10835,10 +10969,14 @@ function updatePlayer(dt){
     return;
   }
   var ix=input.x, iy=input.y;
-  if(input.keys["arrowleft"]||input.keys["a"])ix-=1;
-  if(input.keys["arrowright"]||input.keys["d"])ix+=1;
-  if(input.keys["arrowup"]||input.keys["w"])iy-=1;
-  if(input.keys["arrowdown"]||input.keys["s"])iy+=1;
+  if(typeof mpSteerKeys==="function"){
+    var _mpSteer=mpSteerKeys(); ix+=_mpSteer[0]; iy+=_mpSteer[1];
+  }else{
+    if(input.keys["arrowleft"]||input.keys["a"])ix-=1;
+    if(input.keys["arrowright"]||input.keys["d"])ix+=1;
+    if(input.keys["arrowup"]||input.keys["w"])iy-=1;
+    if(input.keys["arrowdown"]||input.keys["s"])iy+=1;
+  }
   if(progress.settings.gyro&&typeof gyroInput!=="undefined"){
     ix+=gyroInput.x; iy+=gyroInput.y;
   }
@@ -10867,7 +11005,7 @@ function updatePlayer(dt){
     smokeFX(rcsAt,0xdfeaf2,0.38,4);
   }
   var thrBoost=input.throttle>1;
-  var wantBoost=((input.boost||input.keys["shift"])||thrBoost)&&e.boostEnergy>0.02;
+  var wantBoost=((input.boost||(typeof mpHeld==="function"&&mpHeld("boost"))||input.keys["shift"])||thrBoost)&&e.boostEnergy>0.02;
   e.boosting=wantBoost;
   if(wantBoost)e.boostEnergy=Math.max(0,e.boostEnergy-dt*0.34);
   else e.boostEnergy=Math.min(e.stats.boostMax,e.boostEnergy+dt*e.stats.boostRegen);
@@ -10878,7 +11016,7 @@ function updatePlayer(dt){
   else if(wantBoost)thrFrac=Math.max(thrFrac,e.stats.boostMul);
   var targetSpeed=e.stats.speed*thrFrac*(e.subBroken&&e.subBroken.engines?0.6:1)*(e.tractorSlow>0?0.5:1);
   e.speed=lerp(e.speed,targetSpeed,dt*(wantBoost?2.0:1.15));
-  if((input.fire||input.keys[" "]||autoFireReady())&&e.fireCd<=0)fireWeapon(e);
+  if((input.fire||(typeof mpHeld==="function"&&mpHeld("fire"))||autoFireReady())&&e.fireCd<=0)fireWeapon(e);
   /* arena boundary */
   var r=e.mesh.position.length();
   if(r>ARENA_R){
@@ -10955,6 +11093,8 @@ function autoFireReady(){
 var warnUntil=0;
 function showWarn(text){
   var w=$("warn"); w.textContent=text; w.style.opacity="1"; warnUntil=clockT+1.6;
+  if(typeof qwAnnounce==="function")
+    qwAnnounce(text.replace(/⚠\s*/g,""),/INCOMING/.test(text));
 }
 function updateShipCommon(e,dt){
   if(!e.alive){
@@ -13968,8 +14108,8 @@ function buildGraphicsSettings(el){
   var quality=[["off","Off"],["low","Low"],["medium","Medium"],["high","High"],["ultra","Ultra"]];
   var quality4=[["off","Off"],["low","Low"],["medium","Medium"],["high","High"]];
   el.innerHTML='<div class="gfxGrid">'+
-    selRow("Graphics preset","Changing preset updates every option below","preset",
-      [["uhd","4K Ultra HD"],["ultra","Ultra+"],["balanced","Balanced"],["saver","Saver"],["custom","Custom"]])+
+    selRow("Graphics preset","Changing preset updates every option below. Sustainable holds a steady 60 fps and sheds effects in a fixed order (volumetrics, SSR, GTAO, bloom, PCSS to PCF, effect density, render scale, fps cap) with hysteresis — cooler long sessions, separate from Ultra+","preset",
+      [["uhd","4K Ultra HD"],["ultra","Ultra+"],["sustainable","Sustainable (steady 60)"],["balanced","Balanced"],["saver","Saver"],["custom","Custom"]])+
     selRow("Renderer","WebGL2 renders the game (shipping default). WebGPU experimental adds a GPU compute particle layer on top — the scene stays WebGL2 — and falls back automatically if unavailable here","renderer",
       [["webgl2","WebGL2"],["webgpu","WebGPU (experimental)"]])+
     selRow("Lighting quality","Dynamic lights (engine glow, muzzle flashes, explosions, shield hits), GTAO/SSR strength, environment intensity and light shafts. Cinematic 16 lights, High 12, Balanced 8, Performance 4 — the graphics tier caps this too (Saver always 4)","lighting",
@@ -15348,8 +15488,8 @@ function netSendGuestState(){
   if(!player)return;
   var hp=netHostPeer(); if(!hp)return;
   var q=player.mesh.quaternion;
-  var firing=!!(player.alive&&player.stunT<=0&&(input.fire||input.keys[" "]||
-    autoFireReady()));
+  var firing=!!(player.alive&&player.stunT<=0&&(input.fire||
+    (typeof mpHeld==="function"&&mpHeld("fire"))||autoFireReady()));
   netSendSt(hp,{t:"state",p:netVec(player.mesh.position),
     q:[netR3(q.x),netR3(q.y),netR3(q.z),netR3(q.w)],
     sp:netR1(player.speed),bk:netR3(player.bank),bo:player.boosting?1:0,
@@ -18223,7 +18363,7 @@ function applyQuality(modeKey,opts){
     useCustom?(gfxSettings().resScale/100)*(inBattleMode()?1:1.25):
     gfxMode==="uhd"?(inBattleMode()?1.05:1.35)
                 :gfxMode==="ultra"?(inBattleMode()?1.0:1.15)
-                :gfxMode==="balanced"?0.85:0.62;
+                :(gfxMode==="balanced"||gfxMode==="sustainable")?0.85:0.62;
   curPR=Math.min(effPRCap(),Math.max(prFloor(),dpr*startScale));
   sunLight.castShadow=gfx.shadow>0;
   hangarSpot.castShadow=gfx.shadow>0;
@@ -18348,7 +18488,8 @@ var drs={acc:0,n:0,timer:0,minDt:1,good:0,coolUp:3,
    over ~1s windows) only lowers the floor after ~45s of sustained
    misses, so minute-1 peak performance never sets the scale. */
 var DRS_RANGE={uhd:[0.72,1.05],ultra:[0.90,1.0],
-               balanced:[0.75,0.85],saver:[0.55,0.67]};
+               balanced:[0.75,0.85],saver:[0.55,0.67],
+               sustainable:[0.62,0.85]};
 function updateDRS(rawDt,dt){
   if(rawDt>0.001&&rawDt<4)fpsEMA=fpsEMA<0.5?1/rawDt:lerp(fpsEMA,1/rawDt,0.12);
   chipT-=Math.min(rawDt,1);
@@ -18433,6 +18574,8 @@ function paceGate(now){
     pace.minDt=999;
   }
   var cap=(typeof gfxSettings==="function")?gfxSettings().fpsCap:0;
+  var qwCap=(typeof qwSustainFpsCap==="function")?qwSustainFpsCap():0;
+  if(qwCap&&(cap===0||qwCap<cap))cap=qwCap;
   var capDiv=cap>0?Math.max(1,Math.ceil((1000/cap)/pace.refresh-0.02)):1;
   if(pace.div<capDiv)pace.div=capDiv;
   if(pace.div>4)pace.div=4;
@@ -19171,7 +19314,7 @@ var _bm=document.getElementById("bootMsg"); if(_bm)_bm.style.display="none";
    tier rebalance notes, SGSR2 dynamic-object velocity splats.
    Function declarations are hoisted inside the boot scope so earlier
    systems (settings builders, endBattle, net dispatch) can call them. */
-function auditBuildId(){return "sc-2026.12.28-audit1";}
+function auditBuildId(){return "sc-2026.12.28-mp1";}
 function auditManifest(){return [
   "baked-falcon-pbr","gui-hud-2018","pvp-10v10-mqtt-webrtc","upgrades-x1.5",
   "save-export-import-v1","rotating-backups","coach-marks","net-hardening-v2",
@@ -19179,7 +19322,11 @@ function auditManifest(){return [
   "debug-gated","economy-verified","auto-tier-suggest-p90",
   "tier-rebalance-pcss-uhd-only","sgsr2-dyn-velocity-splat",
   "ai-think-decimation","mode-awards-crewai","contracts-450-650",
-  "astc-pending-tooling-webp-maps"];}
+  "astc-pending-tooling-webp-maps",
+  "qw1-benchmark-harness","qw2-hero-readability","qw3-sustainable-ladder",
+  "qw4-pvp-readiness-gate","qw5-a11y-contract","qw6-identity-provenance",
+  "mp7-ship-role-pass","mp8-ktx2-astc-probe-chain","mp9-combat-feel",
+  "mp10-host-departure-rejoin","mp11-gamepad-remap","mp12-pwa-manifest"];}
 function auditLog(code,sub,err){
   if(window.__scLogError)window.__scLogError(code,sub,err);}
 function auditNewToken(){
@@ -19296,6 +19443,12 @@ function auditApplyA11y(){
   var st=progress.settings||{};
   document.body.classList.toggle("cbCues",!!st.cbCues);
   document.body.classList.toggle("reducedFlash",!!st.reducedFlash);
+  document.body.classList.toggle("hudContrast",!!st.hudContrast);
+  var sysRM=window.matchMedia&&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.body.classList.toggle("reducedMotion",!!st.reducedMotion||!!sysRM);
+  if(typeof reducedMotion!=="undefined")
+    reducedMotion=!!st.reducedMotion||!!sysRM;
   document.body.classList.toggle("settingsSimple",st.settingsMode!=="advanced");
   document.documentElement.style.setProperty("--hud-scale",
     String(clamp((st.hudText||100)/100,0.8,1.5)));
@@ -19320,9 +19473,17 @@ function auditSettingsExtrasHTML(){
     '<div class="upgDivider">Accessibility</div>'+
     tog("Colourblind-safe cues","Team/threat brackets use shape + blue/orange/yellow: allies solid blue, enemies dashed orange, locked double yellow","cbCues")+
     tog("Reduced flash","Smaller, shorter muzzle/explosion flashes and no damage vignette flash","reducedFlash")+
+    tog("Contrast-safe HUD","White HUD text with dark backing, thicker yellow/cyan target brackets and solid control buttons — readable over bright nebulae","hudContrast")+
+    tog("Reduced motion","No camera shake, hit-stop or UI animation (also honours your system reduced-motion setting)","reducedMotion")+
     '<div class="setRow"><span>HUD text size<small>Scales HUD labels and target tags</small></span>'+
     '<span><input type="range" data-audit-hudtext min="80" max="150" step="5" value="'+(st.hudText||100)+'" aria-label="HUD text size"> <b id="auditHudTextVal">'+(st.hudText||100)+'%</b></span></div>'+
-    '<div class="upgDivider">Save data</div>'+
+    '<div class="upgDivider">Diagnostics benchmark</div>'+
+    tog("Benchmark capture","Opt-in local frame capture: P50/P95/P99 frame times, long frames, launch timing, renderer capabilities and tier snapshot. Nothing uploads; negligible cost while off","bench")+
+    '<div class="saveTools"><p class="saveNote" id="qwBenchStatus">'+
+    escHtml(qwBenchSummaryText())+'</p>'+
+    '<div class="saveBtnRow"><button type="button" data-qw-bench="copy">COPY REPORT JSON</button>'+
+    '<button type="button" data-qw-bench="download">DOWNLOAD REPORT</button></div></div>'+
+    (typeof mpSettingsHTML==="function"?mpSettingsHTML():"")+'<div class="upgDivider">Save data</div>'+
     '<div class="saveTools"><p class="saveNote">Export a versioned save code to move progress between devices, or import one here. Import validates the code, asks you to confirm, and backs up your current save first.</p>'+
     '<textarea id="saveCodeBox" aria-label="Save code" placeholder="Save code appears here on export — or paste a code to import"></textarea>'+
     '<div class="saveBtnRow"><button type="button" id="saveExportBtn">EXPORT</button>'+
@@ -19337,6 +19498,7 @@ function auditSettingsExtrasHTML(){
     auditDiagHTML();
 }
 function auditWireSettings(el){
+  if(typeof mpWireSettings==="function")mpWireSettings(el);
   Array.prototype.forEach.call(el.querySelectorAll("[data-audit-set]"),function(b){
     b.addEventListener("click",function(){
       initAudio(); SFX.ui();
@@ -19445,6 +19607,16 @@ function auditDiagHTML(){
     'from emissive brightness, sky depth and velocity magnitude; history resets on camera cuts/teleports. '+
     'ASTC/KTX2 texture encoding is pending encoder tooling (astcenc/toktx not available) — baked WebP '+
     'maps stay as-is, nothing faked.</p>'+
+    '<p class="saveNote" id="qwSustainStatus">'+escHtml(qwSustainStatusText())+'</p>'+
+    '<p class="saveNote" id="qwBenchStatusDiag">'+escHtml(qwBenchSummaryText())+'</p>'+
+    '<p class="saveNote">About: an original game by Jay Ayres — original '+
+    'ships, HUD and baked art made for this project, no competitor logos '+
+    'or assets copied. Working title “StarCombat Clone” is consistent '+
+    'in-game; a store-facing rename is still to be decided before any '+
+    'public release. Built with Three.js (MIT licence). '+
+    'Provenance/build manifest above; save codes and benchmark reports '+
+    'carry the build ID.</p>'+
+    (typeof mpDiagHTML==="function"?mpDiagHTML():"")+
     (auditTierSuggestion?'<p class="saveNote" style="color:#ffd9ae">Auto-tier suggestion: '+
       escHtml(auditTierSuggestion)+'</p>':"")+
     '<p class="ptitle">Recent structured errors</p>'+
@@ -19651,8 +19823,1831 @@ function auditFrameSampler(now){
       }
     }
   }
+  qwTick(now,auditLastFrameT?now-auditLastFrameT:0);
   auditLastFrameT=now;
 }
+
+/* ================= quick wins 1-6 (build sc-2026.12.28-qw1) =================
+   1 benchmark harness (opt-in, negligible cost when off)
+   2 hero-ship combat-distance readability (in updateShipVisuals)
+   3 Sustainable quality profile with ordered degradation ladder
+   4 PvP network readiness gate (broker/signaling/ICE/peer/match)
+   5 accessibility contract (labels/roles/state, focus, live regions,
+     touch targets, contrast-safe HUD, haptics already present)
+   6 identity/provenance consistency (build id + manifest + about line)
+   Function declarations hoist inside the boot scope; every entry point
+   guards its state vars so early boot calls are safe. */
+
+/* ---------- QW3: Sustainable profile degradation ladder ---------- */
+var qwSustain={level:0,winAcc:0,winN:0,winT:0,slowWins:0,fastWins:0,
+  coolUntil:0,lastChange:""};
+var QW_SUSTAIN_STEPS=[
+  "Full Sustainable (volumetrics, SSR, GTAO, bloom on)",
+  "Step 1/8: volumetrics off",
+  "Step 2/8: screen-space reflections off",
+  "Step 3/8: GTAO ambient occlusion off",
+  "Step 4/8: bloom reduced",
+  "Step 5/8: PCSS soft shadows -> PCF, 512px shadow map",
+  "Step 6/8: effect/particle density reduced, motion blur off",
+  "Step 7/8: render scale capped (dynamic resolution floor lowered)",
+  "Step 8/8: frame-rate cap 30 fps (coolest, longest sessions)"];
+function qwSustainActive(){
+  return typeof gfxSettings==="function"&&gfxSettings().preset==="sustainable";
+}
+function qwFxDensity(){
+  if(typeof qwSustain==="undefined"||!qwSustain)return 1;
+  return qwSustainActive()&&qwSustain.level>=6?0.55:1;
+}
+function qwSustainFpsCap(){
+  if(typeof qwSustain==="undefined"||!qwSustain)return 0;
+  return qwSustainActive()&&qwSustain.level>=8?30:0;
+}
+/* Ordered degradation applied on top of the Sustainable preset's
+   effective graphics. Called at the end of applyStretchGfx. */
+function qwApplySustain(o,modeKey){
+  if(typeof qwSustain==="undefined"||!qwSustain||!qwSustainActive())return o;
+  var L=qwSustain.level;
+  if(L>=1){o.vol=0; o.volSteps=0; o.volumetrics="off";}
+  if(L>=2){o.ssr=0;}
+  if(L>=3){o.ao=0; o.aoTaps=0;}
+  if(L>=4){o.bloom=Math.min(o.bloom,2); o.bloomStrength=(o.bloomStrength||1)*0.55;}
+  if(L>=5){o.shadowFilter="pcf"; if(o.shadow>0)o.shadow=Math.min(o.shadow,512);}
+  if(L>=6){o.motion=0;}
+  o.sustainLevel=L;
+  return o;
+}
+function qwSustainStatusText(){
+  if(typeof qwSustain==="undefined"||!qwSustain)return "";
+  if(!qwSustainActive())
+    return "Sustainable profile: not selected (Settings > Graphics > "+
+      "Graphics preset > Sustainable). It holds a steady 60 fps target "+
+      "and sheds effects in a fixed order before touching resolution.";
+  return "Sustainable profile active — "+QW_SUSTAIN_STEPS[qwSustain.level]+
+    ". Ladder order: volumetrics, SSR, GTAO, bloom, PCSS->PCF, effect "+
+    "density, render scale, fps cap. Steps down after ~4s over 19.5ms "+
+    "frames, steps back up only after ~20s under 12.8ms (hysteresis, "+
+    "no pumping)."+(qwSustain.lastChange?" Last change: "+qwSustain.lastChange:"");
+}
+function qwSustainSetLevel(n,why){
+  n=clamp(n,0,8);
+  if(n===qwSustain.level)return;
+  qwSustain.level=n;
+  qwSustain.lastChange=QW_SUSTAIN_STEPS[n]+" ("+why+")";
+  qwSustain.coolUntil=performance.now()+6000;
+  qwSustain.slowWins=0; qwSustain.fastWins=0;
+  try{
+    var dpr=window.devicePixelRatio||1;
+    applyQuality(gfxMode,{ramp:true,scale:curPR/dpr});
+    if(n>=7){ /* render-scale step: hard ceiling dynamic res respects */
+      prCeiling=Math.min(prCeiling,dpr*0.72);
+      if(curPR>prCeiling){curPR=Math.max(prFloor(),prCeiling);
+        resize(); syncPRUniforms();}
+    }
+    updateGfxChip();
+  }catch(e){auditLog("SC-SUSTAIN","graphics",e);}
+  if(typeof showToast==="function"&&mode==="battle")
+    showToast("SUSTAINABLE: "+QW_SUSTAIN_STEPS[n].toUpperCase());
+  qwAnnounce("Sustainable profile: "+QW_SUSTAIN_STEPS[n]);
+}
+function qwSustainTick(dtMs,now){
+  if(!qwSustainActive()){
+    if(qwSustain.level!==0){qwSustain.level=0; qwSustain.lastChange="";}
+    qwSustain.winAcc=0; qwSustain.winN=0; qwSustain.winT=0;
+    return;
+  }
+  if(mode!=="battle"||dtMs<=0||dtMs>250)return;
+  qwSustain.winAcc+=dtMs; qwSustain.winN++; qwSustain.winT+=dtMs;
+  if(qwSustain.winT<2000||qwSustain.winN<30)return;
+  var avg=qwSustain.winAcc/qwSustain.winN;
+  qwSustain.winAcc=0; qwSustain.winN=0; qwSustain.winT=0;
+  if(now<qwSustain.coolUntil)return;
+  if(avg>19.5){
+    qwSustain.slowWins++; qwSustain.fastWins=0;
+    if(qwSustain.slowWins>=2&&qwSustain.level<8)
+      qwSustainSetLevel(qwSustain.level+1,
+        "avg frame "+avg.toFixed(1)+"ms sustained");
+  }else if(avg<12.8){
+    qwSustain.fastWins++; qwSustain.slowWins=0;
+    if(qwSustain.fastWins>=10&&qwSustain.level>0)
+      qwSustainSetLevel(qwSustain.level-1,
+        "avg frame "+avg.toFixed(1)+"ms, headroom restored");
+  }else{qwSustain.slowWins=0; qwSustain.fastWins=0;}
+}
+
+/* ---------- QW1: benchmark harness (opt-in) ---------- */
+var qwBench={on:false,samples:[],battle:[],long33:0,long50:0,
+  startedAt:0,modes:{},launch:{bootMs:0,lastLaunchMs:null,launches:0},
+  launchStartT:0,battery:null};
+function qwBenchStart(){
+  qwBench.on=true; qwBench.samples=[]; qwBench.battle=[];
+  qwBench.long33=0; qwBench.long50=0; qwBench.modes={};
+  qwBench.startedAt=performance.now();
+  if(navigator.getBattery)navigator.getBattery().then(function(b){
+    qwBench.battery={level:Math.round(b.level*100)+"%",charging:b.charging};
+  }).catch(function(e){auditLog("SC-BENCH-BATTERY","diagnostics",e);});
+}
+function qwBenchStop(){qwBench.on=false;}
+function qwBenchStats(arr){
+  if(!arr.length)return null;
+  var s=arr.slice().sort(function(a,b){return a-b;});
+  function pct(p){return +s[Math.min(s.length-1,
+    Math.floor(s.length*p))].toFixed(2);}
+  var sum=0; for(var i=0;i<s.length;i++)sum+=s[i];
+  return {frames:s.length,meanMs:+(sum/s.length).toFixed(2),
+    p50Ms:pct(0.5),p95Ms:pct(0.95),p99Ms:pct(0.99),
+    maxMs:+s[s.length-1].toFixed(2),
+    fpsFromP50:+(1000/Math.max(0.01,pct(0.5))).toFixed(1)};
+}
+function qwBenchSummaryText(){
+  if(typeof qwBench==="undefined"||!qwBench)return "";
+  var st=qwBenchStats(qwBench.battle.length?qwBench.battle:qwBench.samples);
+  if(!st)return "Benchmark "+(qwBench.on?"capturing — fly a battle, then copy the report.":
+    "off. Turn it on, fly a battle, then copy/export the JSON report. "+
+    "Nothing is uploaded; capture is a local ring buffer and costs one "+
+    "boolean check per frame while off.");
+  return "Benchmark "+(qwBench.on?"capturing":"stopped")+" · "+
+    st.frames+" frames · P50 "+st.p50Ms+"ms · P95 "+st.p95Ms+
+    "ms · P99 "+st.p99Ms+"ms · max "+st.maxMs+"ms · long frames "+
+    ">33ms: "+qwBench.long33+", >50ms: "+qwBench.long50+
+    (qwBench.launch.lastLaunchMs!==null?
+      " · last launch "+qwBench.launch.lastLaunchMs+"ms":"")+
+    " · build "+auditBuildId();
+}
+function qwBenchReport(){
+  var dpr=window.devicePixelRatio||1, g=gfxSettings();
+  var cap=(typeof renderer!=="undefined"&&renderer.capabilities)||{};
+  return {
+    format:"starcombat-benchmark",version:1,build:auditBuildId(),
+    manifest:auditManifest(),exportedAt:new Date().toISOString(),
+    device:{userAgent:navigator.userAgent,
+      viewport:window.innerWidth+"x"+window.innerHeight,dpr:dpr,
+      hardwareConcurrency:navigator.hardwareConcurrency||null,
+      deviceMemory:navigator.deviceMemory||null,
+      battery:qwBench.battery,
+      thermalProxy:{drsTrend:+(drs.trend||1).toFixed(3),
+        drsThermal:+(drs.thermal||0).toFixed(3),
+        note:"frame-time trend proxy; browsers expose no SoC temperature"}},
+    renderer:{name:(typeof GL_RENDERER_NAME!=="undefined"?GL_RENDERER_NAME:""),
+      softwareGL:!!SOFTWARE_GL,
+      capabilities:{maxTextureSize:cap.maxTextureSize||null,
+        maxCubemapSize:cap.maxCubemapSize||null,
+        maxAttributes:cap.maxAttributes||null,
+        maxVertexUniforms:cap.maxVertexUniforms||null,
+        maxFragmentUniforms:cap.maxFragmentUniforms||null,
+        precision:cap.precision||null},
+      compressedTextures:(typeof COMPRESSED_TEX!=="undefined"?COMPRESSED_TEX:null),
+      info:{drawCalls:renderer.info.render.calls,
+        triangles:renderer.info.render.triangles,
+        geometries:renderer.info.memory.geometries,
+        textures:renderer.info.memory.textures,
+        programs:renderer.info.programs?renderer.info.programs.length:null}},
+    tier:{mode:gfxMode,label:gfx.label,preset:g.preset,
+      renderScale:+(curPR/dpr).toFixed(3),
+      renderPx:Math.round(stageW()*curPR)+"x"+Math.round(stageH()*curPR),
+      refreshHz:Math.round(1000/pace.refresh),paceDiv:pace.div,
+      sustainLevel:qwSustainActive()?qwSustain.level:null,
+      sustainStep:qwSustainActive()?QW_SUSTAIN_STEPS[qwSustain.level]:null,
+      graphics:JSON.parse(JSON.stringify(g))},
+    launch:qwBench.launch,
+    frames:{all:qwBenchStats(qwBench.samples),
+      battle:qwBenchStats(qwBench.battle),
+      longFramesOver33Ms:qwBench.long33,
+      longFramesOver50Ms:qwBench.long50,
+      modes:qwBench.modes,
+      captureSeconds:qwBench.startedAt?
+        +((performance.now()-qwBench.startedAt)/1000).toFixed(1):0},
+    errors:(window.__scErrors||[]).slice(-6)
+  };
+}
+function qwBenchExport(kind,statusEl){
+  var text=JSON.stringify(qwBenchReport(),null,1);
+  function say(m){if(statusEl)statusEl.textContent=m;
+    var s=$("qwBenchStatus"); if(s)s.textContent=m;}
+  if(kind==="download"){
+    try{
+      var a=document.createElement("a");
+      a.href=URL.createObjectURL(new Blob([text],{type:"application/json"}));
+      a.download="starcombat-benchmark-"+auditBuildId()+".json";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){URL.revokeObjectURL(a.href);},4000);
+      say("Benchmark report downloaded ("+text.length+" chars).");
+    }catch(e){auditLog("SC-BENCH-DOWNLOAD","diagnostics",e);
+      say("Download blocked here — use COPY REPORT instead.");}
+    return;
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText)
+    navigator.clipboard.writeText(text).then(function(){
+      say("Benchmark report copied ("+text.length+" chars, build "+
+        auditBuildId()+").");
+    },function(e){auditLog("SC-BENCH-COPY","diagnostics",e);
+      say("Clipboard blocked — use DOWNLOAD REPORT instead.");});
+  else say("Clipboard unavailable — use DOWNLOAD REPORT instead.");
+}
+
+/* ---------- QW5: accessibility ---------- */
+function qwAnnounce(msg,assertive){
+  var el=$(assertive?"qwLiveAssert":"qwLive");
+  if(!el)return;
+  el.textContent=""; /* re-set so repeated messages are announced */
+  setTimeout(function(){el.textContent=msg;},30);
+}
+function qwHumanize(id){
+  return String(id||"").replace(/([a-z])([A-Z])/g,"$1 $2")
+    .replace(/[-_]+/g," ").replace(/\bBtn\b/g,"button").trim();
+}
+function qwA11ySweep(){
+  try{
+    var els=document.querySelectorAll(
+      "button,select,input,textarea,a[href],[role='button']");
+    Array.prototype.forEach.call(els,function(el){
+      if(!el.getAttribute("aria-label")&&!el.getAttribute("aria-labelledby")){
+        var lab=(el.textContent||"").replace(/\s+/g," ").trim()||
+          el.getAttribute("title")||el.getAttribute("placeholder")||
+          qwHumanize(el.id);
+        if(lab)el.setAttribute("aria-label",lab.slice(0,80));
+      }
+      if(el.hasAttribute("data-audit-set")||el.hasAttribute("data-set")||
+         el.hasAttribute("data-gfx-toggle")||el.hasAttribute("data-haptics")||
+         el.hasAttribute("data-fill")||el.hasAttribute("data-audit-mode")||
+         el.hasAttribute("data-outfit"))
+        el.setAttribute("aria-pressed",
+          el.classList.contains("sel")?"true":"false");
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".seg"),
+      function(seg){
+        if(!seg.getAttribute("role"))seg.setAttribute("role","group");
+        if(!seg.getAttribute("aria-label")){
+          var row=seg.closest(".setRow,.gfxRow");
+          var lab=row?row.querySelector("span"):null;
+          var txt=lab?lab.childNodes[0]&&lab.childNodes[0].textContent:"";
+          seg.setAttribute("aria-label",
+            (txt||"Options").replace(/\s+/g," ").trim().slice(0,60));
+        }
+      });
+    Array.prototype.forEach.call(document.querySelectorAll(".overlay"),
+      function(ov){
+        if(!ov.getAttribute("role"))ov.setAttribute("role","dialog");
+        ov.setAttribute("aria-modal","true");
+        if(!ov.getAttribute("aria-label")){
+          var h=ov.querySelector("h2,.ptitle");
+          ov.setAttribute("aria-label",
+            h?h.textContent.replace(/\s+/g," ").trim():"Dialog");
+        }
+        var card=ov.querySelector(".card");
+        if(card&&!card.hasAttribute("tabindex"))card.setAttribute("tabindex","-1");
+      });
+    var gl=$("gl");
+    if(gl){gl.setAttribute("role","img");
+      gl.setAttribute("aria-label",
+        "3D view: your ship in third person. Use the flight controls or "+
+        "keyboard to steer.");}
+    var br=$("brackets"); if(br)br.setAttribute("aria-hidden","true");
+    var hud=$("hud");
+    if(hud){hud.setAttribute("role","region");
+      hud.setAttribute("aria-label","Battle HUD");}
+    var tui=$("touchUI");
+    if(tui){tui.setAttribute("role","group");
+      tui.setAttribute("aria-label","Flight controls");}
+    var radar=$("radar");
+    if(radar){radar.setAttribute("role","img");
+      radar.setAttribute("aria-label","Radar minimap");}
+    var ps=$("pvpStatus");
+    if(ps){ps.setAttribute("role","status");
+      ps.setAttribute("aria-live","polite");}
+    var tabs=$("hangarTabs");
+    if(tabs&&!tabs.getAttribute("role"))tabs.setAttribute("role","tablist");
+  }catch(e){auditLog("SC-A11Y-SWEEP","a11y",e);}
+}
+var qwFocus={overlay:null,returnTo:null,lastCheck:0};
+function qwFocusTick(now){
+  if(now-qwFocus.lastCheck<500)return;
+  qwFocus.lastCheck=now;
+  var vis=null;
+  var list=document.querySelectorAll(
+    ".overlay:not(.hidden),#coachOverlay:not(.hidden)");
+  for(var i=0;i<list.length;i++)
+    if(list[i].offsetParent!==null||list[i].classList.contains("on")){
+      vis=list[i]; break;}
+  if(vis&&vis!==qwFocus.overlay){
+    qwFocus.returnTo=document.activeElement;
+    qwFocus.overlay=vis;
+    var card=vis.querySelector(".card,.coachCard")||vis;
+    if(!card.hasAttribute("tabindex"))card.setAttribute("tabindex","-1");
+    try{card.focus({preventScroll:true});}catch(e){card.focus();}
+    qwA11ySweep();
+  }else if(!vis&&qwFocus.overlay){
+    qwFocus.overlay=null;
+    var back=qwFocus.returnTo; qwFocus.returnTo=null;
+    if(back&&document.contains(back)&&back.focus)
+      try{back.focus({preventScroll:true});}catch(e){back.focus();}
+  }
+}
+
+/* ---------- QW4: PvP network readiness gate ---------- */
+var qwGate={kind:"",lobby:null,proceed:null,token:0,bypass:false,
+  topic:null,echoResolve:null,rows:[]};
+function qwGateRender(){
+  var list=$("pvpGateList"); if(!list)return;
+  var icon={pending:"…",pass:"✓",warn:"!",fail:"✕"};
+  list.innerHTML=qwGate.rows.map(function(r){
+    return '<li class="gateRow gate-'+r.state+'"><span aria-hidden="true">'+
+      icon[r.state]+'</span><span><b>'+escHtml(r.label)+'</b><small>'+
+      escHtml(r.msg)+"</small></span></li>";
+  }).join("");
+  var anyFail=qwGate.rows.some(function(r){return r.state==="fail";});
+  var anyPending=qwGate.rows.some(function(r){return r.state==="pending";});
+  var cont=$("pvpGateContinue");
+  if(cont)cont.disabled=anyFail||anyPending;
+  var sum=$("pvpGateSummary");
+  if(sum)sum.textContent=anyPending?"Checking connection…":
+    anyFail?"A check failed — fix it below, retry, or go back.":
+    "Ready. Continue when you are.";
+}
+function qwGateSet(id,state,msg){
+  qwGate.rows.forEach(function(r){
+    if(r.id===id){r.state=state; r.msg=msg;}});
+  qwGateRender();
+}
+function qwWaitFor(fn,timeoutMs){
+  return new Promise(function(resolve){
+    var t0=performance.now();
+    (function poll(){
+      if(fn())return resolve(true);
+      if(performance.now()-t0>timeoutMs)return resolve(false);
+      setTimeout(poll,150);
+    })();
+  });
+}
+function qwGateIceCheck(){
+  return new Promise(function(resolve){
+    if(!window.RTCPeerConnection)
+      return resolve({state:"fail",msg:"WebRTC is unavailable in this "+
+        "browser, so online PvP cannot run here. Try Chrome/Android "+
+        "WebView, or play offline modes."});
+    var pc,kinds={},done=false;
+    try{pc=new RTCPeerConnection({iceServers:NET_ICE});}
+    catch(e){return resolve({state:"fail",msg:"WebRTC could not start ("+
+      (e&&e.message?e.message:e)+"). Online PvP cannot run here."});}
+    pc.createDataChannel("gate");
+    pc.onicecandidate=function(ev){
+      if(ev.candidate){
+        var m=/typ (\w+)/.exec(ev.candidate.candidate||"");
+        if(m)kinds[m[1]]=true;
+      }else finish();
+    };
+    var timer=setTimeout(finish,6000);
+    function finish(){
+      if(done)return; done=true; clearTimeout(timer);
+      try{pc.close();}catch(e){auditLog("SC-GATE-ICE","pvp",e);}
+      if(kinds.srflx||kinds.relay)
+        resolve({state:"pass",msg:"Direct peer connection path found ("+
+          (kinds.relay?"relay":"public address via STUN")+
+          "). Carrier NAT should not block you."});
+      else if(kinds.host)
+        resolve({state:"warn",msg:"Only local-network candidates found. "+
+          "You can continue, but strict carrier NAT may block some "+
+          "hosts — Wi-Fi or hosting your own lobby works better."});
+      else
+        resolve({state:"fail",msg:"No connection candidates gathered in "+
+          "6s — UDP/WebRTC looks blocked on this network. Try Wi-Fi, "+
+          "disable VPN, or play offline."});
+    }
+    pc.createOffer().then(function(o){return pc.setLocalDescription(o);})
+      .catch(function(e){
+        if(!done){done=true; clearTimeout(timer);
+          resolve({state:"fail",msg:"WebRTC offer failed ("+
+            (e&&e.message?e.message:e)+")."});}
+      });
+  });
+}
+async function qwGateRun(token){
+  var kind=qwGate.kind,lobby=qwGate.lobby;
+  qwGate.rows=[
+    {id:"broker",label:"Lobby relay (broker)",state:"pending",
+     msg:"Connecting to the public MQTT relay…"},
+    {id:"signaling",label:"Signaling round-trip",state:"pending",
+     msg:"Waiting for relay…"},
+    {id:"ice",label:"Direct connection (ICE/STUN)",state:"pending",
+     msg:"Gathering connection candidates…"},
+    {id:"peer",label:kind==="create"?"Host readiness":"Host / peer",
+     state:"pending",msg:"Checking…"},
+    {id:"match",label:"Match state",state:"pending",msg:"Checking…"}];
+  qwGateRender();
+  netMqttConnect();
+  var brokerOk=await qwWaitFor(mqttAnyOpen,8000);
+  if(token!==qwGate.token)return;
+  if(!brokerOk){
+    qwGateSet("broker","fail","Lobby relay unreachable after 8s. Check "+
+      "your connection, VPN or firewall — PvP discovery needs the public "+
+      "MQTT relay (secure WebSocket). Retry, switch network, or play offline.");
+    qwGateSet("signaling","fail","Skipped: no relay connection.");
+  }else{
+    qwGateSet("broker","pass","Connected to the lobby relay.");
+    /* signaling: publish to our own gate topic and await the echo */
+    qwGate.topic=MQTT_PREFIX+"/gate/"+NET.myId;
+    var echo=new Promise(function(res){qwGate.echoResolve=res;});
+    mqttSubscribe(qwGate.topic);
+    mqttPub(qwGate.topic,{t:"gatePing",ts:Date.now()});
+    var sigOk=await Promise.race([echo,
+      qwWaitFor(function(){return false;},5000)]);
+    mqttUnsubscribe(qwGate.topic); qwGate.topic=null; qwGate.echoResolve=null;
+    if(token!==qwGate.token)return;
+    if(sigOk)qwGateSet("signaling","pass",
+      "Signaling messages round-trip through the relay.");
+    else qwGateSet("signaling","fail","Relay connected but the signaling "+
+      "echo timed out (5s) — messages are not getting through. Retry, "+
+      "or switch network; joining would likely hang.");
+  }
+  var ice=await qwGateIceCheck();
+  if(token!==qwGate.token)return;
+  qwGateSet("ice",ice.state,ice.msg);
+  if(kind==="create"){
+    qwGateSet("peer",window.RTCPeerConnection?"pass":"fail",
+      window.RTCPeerConnection?
+        "You will host: your device runs the match simulation. Keep it "+
+        "awake on a stable connection for the whole match.":
+        "WebRTC unavailable — you cannot host from this browser.");
+    qwGateSet("match","pass","New lobby: open, 20 slots (10v10), "+
+      "empty slots "+(progress.pvpFill?"fill with labelled AI.":
+      "stay empty (humans only)."));
+  }else{
+    var fresh=lobby&&(lobby.ts?Date.now()-lobby.ts<90000:true);
+    if(!lobby||!lobby.hostId)
+      qwGateSet("peer","fail","That lobby listing is incomplete — "+
+        "refresh the list and pick a live lobby.");
+    else if(lobby.players>=20)
+      qwGateSet("peer","fail","That lobby just filled (20/20). "+
+        "Go back and pick another lobby, or create your own.");
+    else if(!fresh)
+      qwGateSet("peer","fail","That lobby listing is stale — the host "+
+        "may have left. Refresh and pick a live lobby.");
+    else
+      qwGateSet("peer","pass","Host "+(lobby.host||"Pilot")+" reachable "+
+        "in the list, "+lobby.players+"/20 slots taken.");
+    if(lobby&&lobby.state==="match")
+      qwGateSet("match","warn","Match already in progress — joining "+
+        "takes over an AI slot mid-match.");
+    else
+      qwGateSet("match","pass","Lobby is open and waiting to start.");
+  }
+  qwGateRender();
+  var failed=qwGate.rows.filter(function(r){return r.state==="fail";});
+  qwAnnounce(failed.length?
+    "Connection check failed: "+failed[0].label+". "+failed[0].msg:
+    "Connection check passed. Ready to continue.",!!failed.length);
+}
+function qwGateStart(kind,lobby,proceed){
+  var panel=$("pvpGate");
+  if(!panel){proceed(); return;}
+  qwGate.kind=kind; qwGate.lobby=lobby; qwGate.proceed=proceed;
+  panel.classList.remove("hidden");
+  var title=$("pvpGateTitle");
+  if(title)title.textContent=kind==="create"?
+    "Connection check — create lobby":
+    "Connection check — join "+((lobby&&lobby.host)||"lobby");
+  qwGate.token++;
+  qwGateRun(qwGate.token);
+  var cont=$("pvpGateContinue");
+  if(cont)cont.focus();
+  panel.scrollIntoView({block:"nearest"});
+}
+function qwGateHide(){
+  var panel=$("pvpGate");
+  if(panel)panel.classList.add("hidden");
+  qwGate.token++; qwGate.proceed=null;
+}
+
+/* ---------- shared tick (benchmark + sustain + announcements) ---------- */
+var qwLastMode="",qwHullBand=3,qwShieldUp=true,qwBenchUiT=0,qwLockAnnounced=null;
+function qwTick(now,dtMs){
+  try{
+    if(typeof mode==="string"&&mode!==qwLastMode){
+      var prev=qwLastMode; qwLastMode=mode;
+      if(mode==="launching")qwBench.launchStartT=now;
+      if(mode==="battle"){
+        if(qwBench.launchStartT){
+          qwBench.launch.lastLaunchMs=Math.round(now-qwBench.launchStartT);
+          qwBench.launch.launches++; qwBench.launchStartT=0;
+        }
+        qwHullBand=3; qwShieldUp=true;
+        qwAnnounce("Battle started. Destroy enemy ships and survive.");
+        qwA11ySweep();
+      }
+      if(mode==="ended")qwAnnounce("Match ended.");
+      if(mode==="paused")qwAnnounce("Paused.");
+      if(mode==="hangar"&&prev&&prev!=="hangar")qwAnnounce("Hangar.");
+    }
+    if(qwBench.on&&dtMs>0&&dtMs<1000){
+      qwBench.samples.push(dtMs);
+      if(mode==="battle")qwBench.battle.push(dtMs);
+      if(qwBench.samples.length>7200)qwBench.samples.splice(0,600);
+      if(qwBench.battle.length>7200)qwBench.battle.splice(0,600);
+      if(dtMs>33)qwBench.long33++;
+      if(dtMs>50)qwBench.long50++;
+      qwBench.modes[mode]=(qwBench.modes[mode]||0)+1;
+    }
+    qwSustainTick(dtMs,now);
+    if(mode==="battle"&&typeof player!=="undefined"&&player&&player.alive){
+      var hf=player.hp/Math.max(1,player.maxHp);
+      var band=hf<0.18?0:hf<0.35?1:hf<0.6?2:3;
+      if(band<qwHullBand){
+        qwAnnounce(band===0?"Hull critical.":band===1?"Hull low.":
+          "Hull damaged.",band===0);
+      }
+      qwHullBand=band;
+      if(typeof lockTarget!=="undefined"&&lockTarget&&
+         typeof lockProgress!=="undefined"&&lockProgress>=1&&
+         qwLockAnnounced!==lockTarget){
+        qwLockAnnounced=lockTarget;
+        qwAnnounce("Missile lock: "+(lockTarget.name||"target")+".");
+      }
+      if(typeof lockTarget!=="undefined"&&!lockTarget)qwLockAnnounced=null;
+      var shUp=player.shield>1;
+      if(qwShieldUp&&!shUp)qwAnnounce("Shields down.",true);
+      if(!qwShieldUp&&shUp)qwAnnounce("Shields restored.");
+      qwShieldUp=shUp;
+    }
+    qwFocusTick(now);
+    if(now-qwBenchUiT>2000){
+      qwBenchUiT=now;
+      ["qwBenchStatus","qwBenchStatusDiag"].forEach(function(id){
+        var bs=$(id);
+        if(bs&&document.contains(bs))bs.textContent=qwBenchSummaryText();});
+      var ss=$("qwSustainStatus");
+      if(ss&&document.contains(ss))ss.textContent=qwSustainStatusText();
+    }
+  }catch(e){auditLog("SC-QW-TICK","core",e);}
+}
+
+/* ---------- init ---------- */
+(function qwInit(){
+  qwBench.launch.bootMs=Math.round(performance.now());
+  if(progress.settings&&progress.settings.bench)qwBenchStart();
+  /* live regions */
+  ["qwLive","qwLiveAssert"].forEach(function(id){
+    if($(id))return;
+    var d=document.createElement("div");
+    d.id=id; d.className="qwSrOnly";
+    d.setAttribute("aria-live",id==="qwLiveAssert"?"assertive":"polite");
+    d.setAttribute("role",id==="qwLiveAssert"?"alert":"status");
+    document.body.appendChild(d);
+  });
+  /* PvP gate panel, injected above the lobby browser */
+  var browser=$("pvpBrowser");
+  if(browser&&!$("pvpGate")){
+    var panel=document.createElement("div");
+    panel.id="pvpGate"; panel.className="hidden";
+    panel.setAttribute("role","dialog");
+    panel.setAttribute("aria-label","PvP connection check");
+    panel.innerHTML='<p class="ptitle" id="pvpGateTitle">Connection check</p>'+
+      '<p class="saveNote" id="pvpGateSummary" role="status" '+
+      'aria-live="polite">Checking connection…</p>'+
+      '<ul id="pvpGateList"></ul>'+
+      '<div class="saveBtnRow">'+
+      '<button type="button" id="pvpGateBack">‹ BACK</button>'+
+      '<button type="button" id="pvpGateRetry">RETRY CHECKS</button>'+
+      '<button type="button" id="pvpGateContinue" disabled>CONTINUE ›</button>'+
+      "</div>";
+    browser.parentNode.insertBefore(panel,browser);
+    $("pvpGateBack").addEventListener("click",function(){
+      initAudio(); SFX.ui(); qwGateHide();
+      var c=$("pvpCreateBtn"); if(c)c.focus();
+    });
+    $("pvpGateRetry").addEventListener("click",function(){
+      initAudio(); SFX.ui(); qwGate.token++; qwGateRun(qwGate.token);
+    });
+    $("pvpGateContinue").addEventListener("click",function(){
+      initAudio(); SFX.ui();
+      var proceed=qwGate.proceed;
+      qwGateHide();
+      qwGate.bypass=true;
+      try{if(proceed)proceed();}
+      finally{qwGate.bypass=false;}
+    });
+  }
+  /* wrap PvP entry points with the readiness gate */
+  var origCreate=netCreateLobby, origJoin=netJoinLobby;
+  netCreateLobby=function(){
+    if(qwGate.bypass||NET.role)return origCreate();
+    qwGateStart("create",null,function(){origCreate();});
+  };
+  netJoinLobby=function(lobby){
+    if(qwGate.bypass||NET.role)return origJoin(lobby);
+    qwGateStart("join",lobby,function(){origJoin(lobby);});
+  };
+  var origMqttMsg=netOnMqttMessage;
+  netOnMqttMessage=function(topic,payload){
+    if(qwGate.topic&&topic===qwGate.topic&&qwGate.echoResolve){
+      var res=qwGate.echoResolve; qwGate.echoResolve=null; res(true);
+      return;
+    }
+    return origMqttMsg(topic,payload);
+  };
+  /* benchmark + settings delegation (settings HTML is rebuilt often) */
+  document.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest("[data-qw-bench]"):null;
+    if(b){initAudio(); SFX.ui(); qwBenchExport(b.getAttribute("data-qw-bench")); return;}
+    var t=e.target.closest?e.target.closest("[data-audit-set]"):null;
+    if(t&&t.getAttribute("data-audit-set")==="bench"){
+      setTimeout(function(){
+        if(progress.settings.bench)qwBenchStart(); else qwBenchStop();
+        var bs=$("qwBenchStatus");
+        if(bs)bs.textContent=qwBenchSummaryText();
+      },0);
+    }
+  });
+  /* focus trap for modal overlays */
+  document.addEventListener("keydown",function(e){
+    if(e.key!=="Tab"||!qwFocus.overlay)return;
+    var f=qwFocus.overlay.querySelectorAll(
+      "button:not(:disabled),select,input,textarea,a[href],[tabindex='0']");
+    var vis=Array.prototype.filter.call(f,function(el){
+      return el.offsetParent!==null;});
+    if(!vis.length)return;
+    var first=vis[0],last=vis[vis.length-1];
+    if(e.shiftKey&&(document.activeElement===first||
+        !qwFocus.overlay.contains(document.activeElement))){
+      e.preventDefault(); last.focus();
+    }else if(!e.shiftKey&&document.activeElement===last){
+      e.preventDefault(); first.focus();
+    }
+  },true);
+  qwA11ySweep();
+  setInterval(function(){if(mode!=="battle")qwA11ySweep();},2500);
+  document.addEventListener("click",function(){
+    setTimeout(qwA11ySweep,60);},true);
+})();
+
+
+/* ================= medium phase 7-12 (build sc-2026.12.28-mp1) =================
+   7 role silhouette/material pass for the 7 procedural ships
+   8 KTX2/ASTC capability probe + fallback-chain scaffolding (no faked
+     compressed assets; WebP maps remain the shipped format)
+   9 combat feel: hit emphasis, shield-impact direction, weapon
+     anticipation, missile-warning readability, kill confirmation,
+     non-colour shape cues, concurrent-effect caps
+   10 host departure: snapshot-stall detection, clear match-end/rejoin
+     UX, stored snapshot, no silent desync
+   11 gamepad + remappable action layer (touch/keyboard/mouse/gamepad)
+   12 PWA manifest/meta/installability within Space hosting limits
+   Preserves the QW build, baked Falcon, GUI/HUD, PvP, saves/settings,
+   tiers, controls, audio and safe-launch. Function declarations hoist
+   inside the boot scope; vars are guarded so early boot calls are safe. */
+
+/* ---------- 7. other ships: role silhouette/material distinction ----------
+   The Falcon (baked mesh/PBR) is untouched. The 7 procedural ships get
+   authored role add-ons from shared modular materials/geometries, a
+   per-role material-parameter set, and an LOD/draw budget: silhouette
+   parts stay visible at range, near-detail parts drop first. The
+   procedural BUILDERS fallback in makeShip is preserved — if the role
+   pass fails, the plain procedural ship is returned as before. */
+var MP_ROLE={
+  sparrow:{role:"Interceptor",rough:0.32,metal:0.55,clear:0.7,env:0.95,accentEI:1.6},
+  hornet:{role:"Bomber",rough:0.58,metal:0.62,clear:0.25,env:0.7,accentEI:1.1},
+  viper:{role:"Stealth",rough:0.88,metal:0.3,clear:0.05,env:0.45,accentEI:0.8},
+  guardian:{role:"Support — Caduceus",rough:0.42,metal:0.35,clear:0.55,env:0.85,accentEI:1.5},
+  manta:{role:"Support — Manta",rough:0.38,metal:0.4,clear:0.6,env:0.9,accentEI:1.4},
+  halo:{role:"Support — Halo",rough:0.35,metal:0.75,clear:0.65,env:1.0,accentEI:1.5},
+  titan:{role:"Flagship-adjacent heavy bomber",rough:0.52,metal:0.8,clear:0.3,env:0.75,accentEI:1.2}
+};
+var MP_SHIP_BUDGET={}, MP_GEO={}, MP_MAT={};
+function mpGeo(kind){
+  if(MP_GEO[kind])return MP_GEO[kind];
+  var g=kind==="box"?new THREE.BoxGeometry(1,1,1):
+    kind==="cyl"?new THREE.CylinderGeometry(0.5,0.5,1,14):
+    kind==="cone"?new THREE.ConeGeometry(0.5,1,14):
+    kind==="torus"?new THREE.TorusGeometry(1,0.09,8,36):
+    kind==="arc"?new THREE.TorusGeometry(1,0.07,8,24,Math.PI*1.15):
+    new THREE.SphereGeometry(0.5,14,10);
+  MP_GEO[kind]=g; return g;
+}
+function mpMat(color,rough,metal,emissive,ei){
+  var k=[color,rough,metal,emissive,ei].join("|");
+  if(!MP_MAT[k])MP_MAT[k]=new THREE.MeshStandardMaterial({
+    color:color,roughness:rough,metalness:metal,
+    emissive:emissive||0x000000,emissiveIntensity:ei||0,envMapIntensity:0.8});
+  return MP_MAT[k];
+}
+function mpPart(group,kind,mat,x,y,z,sx,sy,sz,rx,ry,rz,far){
+  var m=new THREE.Mesh(mpGeo(kind),mat);
+  m.position.set(x,y,z); m.scale.set(sx,sy,sz);
+  m.rotation.set(rx||0,ry||0,rz||0);
+  m.castShadow=true; m.receiveShadow=true;
+  m.userData.mpFar=!!far;
+  group.add(m); return m;
+}
+function mpRoleParts(def,group,mats){
+  var A=mats.accent,D=mats.dark,M=mats.main,W=mats.warn;
+  [-1,1].forEach(function(s){
+    if(def.id==="sparrow"){
+      mpPart(group,"box",M,s*2.6,0.55,-2.8,2.6,0.12,1.1,0,0,-s*0.18,true);
+      mpPart(group,"cyl",D,s*1.7,0.9,4.6,0.16,0.16,2.6,Math.PI/2,0,0,true);
+      mpPart(group,"box",A,s*5.6,0.35,0.8,0.5,0.16,0.9,0,0,0,false);
+    }else if(def.id==="hornet"){
+      mpPart(group,"cyl",D,s*4.4,-0.75,0.4,1.1,1.1,4.6,Math.PI/2,0,0,true);
+      mpPart(group,"cone",W,s*4.4,-0.75,-2.2,1.05,1.4,1.05,-Math.PI/2,0,0,false);
+      mpPart(group,"box",W,s*2.2,1.0,-1.5,0.28,0.14,3.0,0,0,0,false);
+    }else if(def.id==="viper"){
+      mpPart(group,"box",D,s*3.4,1.0,3.8,0.14,1.7,2.2,0,0,s*0.5,true);
+      mpPart(group,"box",A,s*1.4,0.75,-0.6,0.2,0.1,3.6,0,0,0,false);
+    }else if(def.id==="guardian"){
+      mpPart(group,"cyl",M,s*3.2,0.2,1.2,0.9,0.9,3.4,Math.PI/2,0,0,true);
+      mpPart(group,"sph",A,s*3.2,0.2,-0.7,0.55,0.55,0.55,0,0,0,false);
+    }else if(def.id==="manta"){
+      mpPart(group,"arc",M,s*4.6,0.7,1.6,3.2,3.2,3.2,0,s*0.4,-s*0.7,true);
+      mpPart(group,"sph",A,s*7.6,0.4,2.6,0.55,0.55,0.55,0,0,0,false);
+    }else if(def.id==="halo"){
+      mpPart(group,"sph",A,s*2.2,2.3,0.8,0.5,0.5,0.5,0,0,0,false);
+      mpPart(group,"box",M,s*2.8,0.5,1.8,0.4,0.5,2.6,0,0,s*0.15,true);
+    }else if(def.id==="titan"){
+      mpPart(group,"box",M,s*3.6,1.25,-0.4,3.0,0.55,4.4,0,0,-s*0.12,true);
+      mpPart(group,"cyl",D,s*2.4,0.1,4.9,1.5,1.5,1.6,Math.PI/2,0,0,true);
+      mpPart(group,"box",W,s*3.6,1.6,-2.2,2.6,0.16,0.5,0,0,0,false);
+    }
+  });
+  if(def.id==="sparrow")
+    mpPart(group,"cyl",D,0,0.35,-6.2,0.07,0.07,1.8,Math.PI/2,0,0,false);
+  else if(def.id==="hornet")
+    mpPart(group,"box",M,0,1.55,0.8,2.2,0.8,3.6,0,0,0,true);
+  else if(def.id==="viper"){
+    mpPart(group,"box",D,0,1.7,0.2,0.14,1.5,3.4,0,0,0,true);
+    mpPart(group,"box",A,0,1.05,-1.2,0.3,0.12,4.6,0,0,0,false);
+  }else if(def.id==="guardian"){
+    mpPart(group,"box",A,0,2.0,0.6,0.5,1.7,0.18,0,0,0,true);
+    mpPart(group,"box",A,0,2.0,0.6,1.5,0.5,0.18,0,0,0,true);
+    mpPart(group,"torus",M,0,2.0,0.6,1.6,1.6,1.6,0,0,0,false);
+  }else if(def.id==="manta")
+    mpPart(group,"box",M,0,1.5,1.8,0.16,1.4,2.6,0,0,0,true);
+  else if(def.id==="halo"){
+    mpPart(group,"torus",A,0,2.3,0.8,2.3,2.3,2.3,1.15,0,0,true);
+    mpPart(group,"sph",A,0,3.4,0.2,0.5,0.5,0.5,0,0,0,false);
+    mpPart(group,"box",D,0,-1.0,0.4,0.5,0.9,3.2,0,0,0,true);
+  }else if(def.id==="titan"){
+    mpPart(group,"box",D,0,2.15,-1.9,3.4,0.6,1.2,0,0,0,true);
+    mpPart(group,"cyl",D,0,2.0,1.6,1.5,0.8,1.5,0,0,0,false);
+  }
+}
+function mpRolePass(mesh,def){
+  if(!mesh||!def||def.id==="falcon"||!MP_ROLE[def.id])return mesh;
+  var u=mesh.userData;
+  if(!u||u.mpRole)return mesh;
+  try{
+    var r=MP_ROLE[def.id];
+    /* shared modular material params per role */
+    if(u.hullMat){u.hullMat.metalness=r.metal;u.hullMat.clearcoat=r.clear;
+      u.hullMat.envMapIntensity=r.env;}
+    if(u.wingMat){u.wingMat.roughness=r.rough;u.wingMat.metalness=r.metal;
+      u.wingMat.envMapIntensity=r.env;}
+    u.clearcoatBase=r.clear;
+    if(u.sigMat)u.sigMat.emissiveIntensity=r.accentEI;
+    var mats={
+      main:mpMat(new THREE.Color(def.color).multiplyScalar(0.72).getHex(),
+        r.rough,r.metal,0x000000,0),
+      dark:mpMat(0x27313c,0.5,0.9,0x000000,0),
+      warn:mpMat(0xe8a420,0.55,0.4,0x3a2404,0.5),
+      accent:mpMat(0x0a0f0a,0.4,0.3,def.accent,r.accentEI)};
+    var group=new THREE.Group();
+    group.name="RolePass_"+def.id;
+    mpRoleParts(def,group,mats);
+    u.inner.add(group);
+    var far=0;
+    group.children.forEach(function(c){if(c.userData.mpFar)far++;});
+    u.mpRole={id:def.id,role:r.role,group:group,
+      meshes:group.children.length,farMeshes:far};
+    MP_SHIP_BUDGET[def.id]={role:r.role,meshes:group.children.length,
+      farMeshes:far,drawBudget:12};
+  }catch(e){auditLog("SC-MP-ROLE","ships",e);}
+  return mesh;
+}
+function mpShipBudgetText(){
+  return SHIPS.filter(function(s){return s.id!=="falcon";}).map(function(s){
+    var b=MP_SHIP_BUDGET[s.id];
+    return s.name+" ("+MP_ROLE[s.id].role+")"+
+      (b?": +"+b.meshes+" role meshes ("+b.farMeshes+
+        " silhouette at range), budget "+b.drawBudget:"");
+  }).join(" · ");
+}
+
+/* ---------- 8. KTX2/ASTC probe + fallback-chain scaffolding ----------
+   No encoder (astcenc/toktx) is available locally and no .ktx2 assets
+   or KTX2 loader/transcoder are bundled, so nothing compressed is
+   faked: this probes the device, records the fallback chain a future
+   offline pipeline would target, and keeps the shipped WebP maps. */
+var MP_TEX=null;
+function mpTexProbe(){
+  if(MP_TEX)return MP_TEX;
+  var p={astc:false,etc2:false,etc1:false,s3tc:false,bptc:false,
+    basisu:false,maxTextureSize:null,anisotropy:null,chain:[],
+    preferred:null,ktx2AssetsShipped:false,loaderBundled:false,
+    encoderAvailable:false,activeFormat:"WebP -> RGBA8 (current, shipped)"};
+  try{
+    var gl=renderer.getContext();
+    var ext=gl.getSupportedExtensions()||[];
+    function has(n){return ext.indexOf(n)>=0||!!gl.getExtension(n);}
+    p.astc=has("WEBGL_compressed_texture_astc");
+    p.etc2=has("WEBGL_compressed_texture_etc");
+    p.etc1=has("WEBGL_compressed_texture_etc1");
+    p.s3tc=has("WEBGL_compressed_texture_s3tc");
+    p.bptc=has("WEBGL_compressed_texture_bptc");
+    p.basisu=has("KHR_texture_basisu");
+    p.maxTextureSize=renderer.capabilities.maxTextureSize||null;
+    p.anisotropy=renderer.capabilities.getMaxAnisotropy?
+      renderer.capabilities.getMaxAnisotropy():null;
+  }catch(e){auditLog("SC-MP-TEXPROBE","graphics",e);}
+  if(p.astc)p.chain.push("ASTC 4x4 (KTX2)");
+  if(p.etc2)p.chain.push("ETC2 RGBA (KTX2)");
+  if(p.bptc)p.chain.push("BC7 (KTX2)");
+  if(p.s3tc)p.chain.push("S3TC/DXT (KTX2)");
+  if(p.etc1)p.chain.push("ETC1 (KTX2)");
+  p.chain.push("WebP -> RGBA8 (current, shipped)");
+  p.preferred=p.chain[0];
+  MP_TEX=p; return p;
+}
+function mpDecodedFalconMB(){
+  try{
+    var bytes=0,n=0;
+    Object.keys(FALCON_PBR.tex).forEach(function(k){
+      var im=FALCON_PBR.tex[k].image;
+      if(im&&im.width>16){bytes+=im.width*im.height*4*1.333;n++;}
+    });
+    return n?+(bytes/1048576).toFixed(1):null;
+  }catch(e){return null;}
+}
+function mpTexFormatFor(kind){
+  var p=mpTexProbe();
+  return {kind:kind||"albedo",preferred:p.preferred,
+    fallback:p.chain.slice(1),active:p.activeFormat,
+    reason:"no KTX2 assets, encoder or loader in this build — "+
+      "probe + fallback chain only, nothing faked"};
+}
+function mpTexDiagText(){
+  var p=mpTexProbe(),mb=mpDecodedFalconMB();
+  return "Texture compression: ASTC "+(p.astc?"yes":"no")+" · ETC2 "+
+    (p.etc2?"yes":"no")+" · BC7/BPTC "+(p.bptc?"yes":"no")+" · S3TC "+
+    (p.s3tc?"yes":"no")+" · ETC1 "+(p.etc1?"yes":"no")+
+    " · KHR_texture_basisu "+(p.basisu?"yes":"no")+
+    " · max texture "+(p.maxTextureSize||"?")+" · anisotropy "+
+    (p.anisotropy||"?")+". Fallback chain for a future offline KTX2 "+
+    "pipeline: "+p.chain.join(" → ")+". Active format stays "+
+    p.activeFormat+": no encoder (astcenc/toktx) locally, no .ktx2 "+
+    "assets shipped and no KTX2 loader/transcoder bundled, so no "+
+    "compressed assets are faked."+
+    (mb?" Falcon baked maps currently decode to ~"+mb+
+      " MB RGBA8 (with mips) — the measured prize for ASTC.":"");
+}
+
+/* ---------- 9. combat feel ----------
+   Shape-first cues (not colour-only): ◇ shield hit, ✕ hull hit,
+   ✕✕ heavy, ★ kill. Shield-impact direction names the sector.
+   Missile warning shows bearing arrow, type, distance and ETA.
+   Weapon anticipation is a charge bar under the crosshair.
+   Concurrent effects are capped per tier/Sustainable step. */
+var MP_FX={lastKills:null,missileUiT:0,hitTimer:0,shieldTimer:0,killTimer:0};
+function mpFxCaps(){
+  var c=gfxMode==="saver"?{spark:10,smoke:8,flash:4,flip:3}:
+    (gfxMode==="balanced"||gfxMode==="sustainable")?
+      {spark:18,smoke:14,flash:6,flip:5}:
+      {spark:36,smoke:28,flash:10,flip:10};
+  if(typeof qwSustainActive==="function"&&qwSustainActive()&&
+     qwSustain.level>=6){
+    c.spark=Math.ceil(c.spark/2);c.smoke=Math.ceil(c.smoke/2);
+    c.flash=Math.ceil(c.flash/2);c.flip=Math.ceil(c.flip/2);
+  }
+  if(progress.settings&&progress.settings.reducedFlash)
+    c.flash=Math.min(c.flash,4);
+  return c;
+}
+function mpPoolActive(pool){
+  var n=0;
+  for(var i=0;i<pool.length;i++)if(pool[i].life>0)n++;
+  return n;
+}
+function mpShowHit(amount,kind){
+  var el=$("mpHit"); if(!el)return;
+  var sym=kind==="kill"?"★":kind==="shield"?"◇":
+    (amount>=22?"✕✕":"✕");
+  el.textContent=sym+" "+Math.max(1,Math.round(amount));
+  el.className="show "+(kind||"hull")+(amount>=22?" heavy":"");
+  hitmarkT=Math.max(hitmarkT,kind==="kill"?0.3:0.16);
+  clearTimeout(MP_FX.hitTimer);
+  MP_FX.hitTimer=setTimeout(function(){el.className="";},
+    kind==="kill"?900:520);
+}
+function mpShowShieldDir(attacker,target,amount,shieldAbsorbed){
+  var el=$("mpShieldDir"); if(!el)return;
+  var sector="INCOMING",arrow="▲";
+  if(attacker&&target){
+    var rel=attacker.mesh.position.clone().sub(target.mesh.position);
+    var fwd=forwardOf(target);
+    var right=V3(1,0,0).applyQuaternion(target.mesh.quaternion);
+    var a=Math.atan2(rel.dot(right),rel.dot(fwd));
+    var deg=a*180/Math.PI;
+    if(deg>=-45&&deg<45){sector="FRONT";arrow="▲";}
+    else if(deg>=45&&deg<135){sector="RIGHT";arrow="▶";}
+    else if(deg>=-135&&deg<-45){sector="LEFT";arrow="◀";}
+    else{sector="REAR";arrow="▼";}
+  }
+  el.textContent=arrow+" "+sector+" "+
+    (shieldAbsorbed?"◇ SHIELD":"✕ HULL")+" −"+Math.max(1,Math.round(amount));
+  el.className="show "+(shieldAbsorbed?"shield":"hull");
+  clearTimeout(MP_FX.shieldTimer);
+  MP_FX.shieldTimer=setTimeout(function(){el.className="";},1100);
+}
+function mpShowKill(){
+  var el=$("mpKill"); if(!el)return;
+  var streak=player&&player.streak>1?" · "+player.streak+" STREAK":"";
+  el.textContent="★ TARGET DOWN"+streak+" · "+score[0]+"–"+score[1];
+  el.className="show";
+  clearTimeout(MP_FX.killTimer);
+  MP_FX.killTimer=setTimeout(function(){el.className="";},1600);
+  if(typeof qwAnnounce==="function")qwAnnounce("Target destroyed.");
+}
+function mpCombatTick(now){
+  if(mode!=="battle"||!player){
+    var mw=$("mpMissileWarn"); if(mw)mw.className="";
+    var ch=$("mpCharge"); if(ch)ch.className="";
+    if(mode==="hangar")MP_FX.lastKills=null;
+    return;
+  }
+  /* kill confirmation (host + guest: stats.kills is authoritative) */
+  if(typeof stats!=="undefined"&&stats){
+    if(MP_FX.lastKills===null||stats.kills<MP_FX.lastKills)
+      MP_FX.lastKills=stats.kills;
+    else if(stats.kills>MP_FX.lastKills){
+      MP_FX.lastKills=stats.kills; mpShowKill();
+    }
+  }
+  /* weapon anticipation: gun charge / vent / heat state */
+  var charge=$("mpCharge");
+  if(charge&&player.alive){
+    var w=WEAPONS[player.weaponIdx||0];
+    var interval=w&&w.rate?1/w.rate:0.15;
+    var frac=player.ventT>0?0:clamp(1-Math.max(0,player.fireCd)/interval,0,1);
+    charge.className="show"+(frac>=1?" ready":"")+
+      (player.ventT>0?" vent":"");
+    var fill=charge.firstChild;
+    if(fill)fill.style.width=Math.round(frac*100)+"%";
+    var lab=charge.lastChild;
+    if(lab)lab.textContent=player.ventT>0?"◆ GUNS VENTING":
+      (player.heat||0)>0.8?"◆ GUN HEAT HIGH":
+      frac>=1?"◆ GUNS READY":"◇ GUNS CHARGING";
+  }else if(charge)charge.className="";
+  /* missile warning readability: nearest inbound seeker */
+  if(now-MP_FX.missileUiT<100)return;
+  MP_FX.missileUiT=now;
+  var warn=$("mpMissileWarn"); if(!warn)return;
+  var best=null,bestEta=1e9;
+  if(player.alive&&typeof missiles!=="undefined"){
+    missiles.forEach(function(m){
+      if(m.target!==player)return;
+      var d=m.m.position.distanceTo(player.mesh.position);
+      var closing=Math.max(40,m.vel.length());
+      var eta=d/closing;
+      if(eta<bestEta){bestEta=eta;best={m:m,d:d,eta:eta};}
+    });
+  }
+  if(!best){warn.className="";return;}
+  var rel=best.m.m.position.clone().sub(player.mesh.position);
+  var fwd=forwardOf(player);
+  var right=V3(1,0,0).applyQuaternion(player.mesh.quaternion);
+  var ang=Math.atan2(rel.dot(right),rel.dot(fwd));
+  var arrows=["▲","▶","▼","◀"];
+  var idx=((Math.round(ang/(Math.PI/2))%4)+4)%4;
+  var type=best.m.type||MISSILES[0];
+  var urgent=best.eta<1.2;
+  warn.textContent=(urgent?"▲▲ ":"▲ ")+arrows[idx]+" INCOMING "+
+    type.short+" · "+Math.round(best.d)+"m · "+best.eta.toFixed(1)+
+    "s · ROLL ("+mpKeyName(mpBind("roll").key)+") / FLARE ("+
+    mpKeyName(mpBind("flare").key)+")";
+  warn.className="show"+(urgent?" urgent":"");
+  warn.style.transform="translateX(-50%) rotate(0deg)";
+}
+
+/* ---------- 10. host departure ----------
+   Detection: explicit hostLeft/lobbyClosed, channel/ICE drop, and a
+   snapshot-stall watchdog (guest in battle: >2.5s without a host
+   snapshot shows a desync banner — never silent — and >9s ends the
+   match as host departure). The last snapshot summary is stored so
+   the end screen can show exactly where the match stopped and offer
+   rejoin (same lobby if it reappears / host re-hosts) or hosting a
+   rematch with the same zone/match. Full host migration is not
+   possible in host-authoritative MQTT+WebRTC without a server; the
+   panel says so instead of pretending. */
+var MP_NET={lastSnapAt:0,lastSnapSave:0,departed:null,stallShown:false,
+  lobbyWarnT:0};
+function mpCaptureLobbyInfo(){
+  return {lobbyId:NET.lobbyId,
+    host:NET.lobby?NET.lobby.host:"Host",
+    zone:sel.map,match:sel.match,fill:progress.pvpFill,
+    score:score.slice(),matchT:Math.round(matchT),
+    mySlot:NET.mySlot,at:Date.now()};
+}
+function mpStoreSnapshot(msg){
+  try{
+    var info=mpCaptureLobbyInfo();
+    info.ents=msg&&msg.ents?msg.ents.length:0;
+    info.build=auditBuildId();
+    window.localStorage.setItem(SAVE_KEY+":pvp-snapshot",
+      JSON.stringify(info));
+  }catch(e){auditLog("SC-MP-SNAPSHOT","pvp",e);}
+}
+function mpStoredSnapshot(){
+  try{return JSON.parse(window.localStorage.getItem(
+    SAVE_KEY+":pvp-snapshot")||"null");}
+  catch(e){return null;}
+}
+function mpFindRejoinLobby(info){
+  if(!info)return null;
+  var found=null;
+  Object.keys(NET.lobbies||{}).forEach(function(id){
+    var l=NET.lobbies[id];
+    if(l.players>=20)return;
+    if(id===info.lobbyId||l.host===info.host)found=l;
+  });
+  return found;
+}
+function mpShowDeparture(why,info){
+  info=info||mpStoredSnapshot()||mpCaptureLobbyInfo();
+  MP_NET.departed={why:why,info:info};
+  var panel=$("mpDeparture"); if(!panel)return;
+  var mins=Math.floor((info.matchT||0)/60),secs=(info.matchT||0)%60;
+  $("mpDepartureBody").textContent=
+    why+". The match has ended as a victory by forfeit and your "+
+    "credits are already banked. Last host snapshot: Blue "+
+    (info.score?info.score[0]:0)+" – "+(info.score?info.score[1]:0)+
+    " Red with "+mins+":"+(secs<10?"0":"")+secs+" left, slot "+
+    (info.mySlot>=0?info.mySlot+1:"—")+" in "+(info.host||"Host")+
+    "'s lobby ("+MAPS[info.zone||0].name+", "+
+    MATCHES[info.match||0].name+"). Host migration is not possible "+
+    "without a server, so the match cannot resume from the snapshot "+
+    "— but you can rejoin the host if they re-host, or host a "+
+    "rematch with the same zone and match length.";
+  panel.classList.remove("hidden");
+  mpDeparturePoll();
+  var btn=$("mpHostRematchBtn"); if(btn)btn.focus();
+  if(typeof qwAnnounce==="function")
+    qwAnnounce("Host departed. Match ended by forfeit. "+
+      "Rejoin or host a rematch from the panel.",true);
+}
+function mpDeparturePoll(){
+  var panel=$("mpDeparture");
+  if(!panel||panel.classList.contains("hidden")||!MP_NET.departed)return;
+  var lobby=mpFindRejoinLobby(MP_NET.departed.info);
+  var btn=$("mpRejoinBtn");
+  if(btn){
+    btn.disabled=!lobby;
+    btn.textContent=lobby?("REJOIN "+String(lobby.host).toUpperCase()+
+      "'S LOBBY"):"REJOIN — WAITING FOR HOST TO RE-HOST…";
+  }
+}
+function mpHideDeparture(){
+  var panel=$("mpDeparture");
+  if(panel)panel.classList.add("hidden");
+  MP_NET.departed=null;
+}
+function mpDepartureGo(kind){
+  var info=MP_NET.departed?MP_NET.departed.info:null;
+  var lobby=kind==="rejoin"?mpFindRejoinLobby(info):null;
+  mpHideDeparture();
+  initAudio(); SFX.ui();
+  if(kind==="hangar"){toHangar(); hangarTab="pvp"; refreshHangar(false);
+    if(typeof buildPvPLobby==="function")buildPvPLobby(); return;}
+  if(info&&kind==="host"){
+    sel.map=clamp(info.zone||0,0,MAPS.length-1);
+    sel.match=clamp(info.match||0,0,MATCHES.length-1);
+    progress.pvpFill=info.fill?1:0; saveProgress();
+  }
+  toHangar(); hangarTab="pvp"; refreshHangar(false);
+  if(typeof buildPvPLobby==="function")buildPvPLobby();
+  if(kind==="rejoin"&&lobby)netJoinLobby(lobby);
+  else if(kind==="host")netCreateLobby();
+}
+function mpNetTick(now){
+  var desync=$("mpDesync");
+  if(NET.role==="guest"&&NET.inMatch&&mode==="battle"){
+    if(!MP_NET.lastSnapAt)MP_NET.lastSnapAt=now;
+    var age=now-MP_NET.lastSnapAt;
+    if(age>9000){
+      MP_NET.lastSnapAt=0;
+      if(desync)desync.className="";
+      var hp=typeof netHostPeer==="function"?netHostPeer():null;
+      if(hp)netPeerDropped(hp,"timed out — no host snapshots for 9s");
+      return;
+    }
+    if(age>2500){
+      if(desync){
+        desync.textContent="⚠ HOST CONNECTION STALLED — last snapshot "+
+          (age/1000).toFixed(1)+"s ago. Holding position; the match "+
+          "ends cleanly if the host does not return.";
+        desync.className="show";
+      }
+      if(!MP_NET.stallShown){
+        MP_NET.stallShown=true;
+        if(typeof qwAnnounce==="function")
+          qwAnnounce("Host connection stalled.",true);
+      }
+    }else if(desync)desync.className="";
+  }else{
+    if(desync)desync.className="";
+    MP_NET.stallShown=false;
+    if(!NET.inMatch)MP_NET.lastSnapAt=0;
+    /* lobby heartbeat: host announce goes stale while we sit in room */
+    if(NET.role==="guest"&&!NET.inMatch&&mode==="hangar"&&
+       now-MP_NET.lobbyWarnT>5000){
+      MP_NET.lobbyWarnT=now;
+      var l=NET.lobbyId&&NET.lobbies?NET.lobbies[NET.lobbyId]:null;
+      if(l&&l.exp&&Date.now()>l.exp+15000)
+        netSetStatus('<span class="bad">Host lobby heartbeat lost.</span> '+
+          "The host may have left — leave and pick another lobby, or "+
+          "wait for the announce to return.");
+    }
+  }
+  mpDeparturePoll();
+}
+
+/* ---------- 11. gamepad + remappable action layer ----------
+   One action table drives keyboard, gamepad and (via the existing
+   touch buttons / mouse) touch+mouse parity. Bindings persist in
+   progress.settings.bindings (sanitised on load); defaults reproduce
+   the previous hard-coded keys exactly. Left stick steers, right
+   stick Y throttles, triggers fire/boost, dpad/stick + A/B navigate
+   menus. Deadzone is radial and adjustable. */
+var MP_ACTIONS=[
+  {id:"steerLeft",label:"Steer left",key:"a",alt:"arrowleft",pad:14,held:1},
+  {id:"steerRight",label:"Steer right",key:"d",alt:"arrowright",pad:15,held:1},
+  {id:"pitchUp",label:"Pitch up",key:"w",alt:"arrowup",pad:12,held:1},
+  {id:"pitchDown",label:"Pitch down",key:"s",alt:"arrowdown",pad:13,held:1},
+  {id:"fire",label:"Fire guns",key:" ",pad:7,held:1},
+  {id:"boost",label:"Boost",key:"shift",pad:6,held:1},
+  {id:"missile",label:"Fire missiles",key:"f",pad:5},
+  {id:"missileType",label:"Missile type",key:"g",pad:3},
+  {id:"roll",label:"Barrel roll",key:"e",pad:0},
+  {id:"flare",label:"Flares",key:"q",pad:4},
+  {id:"ability",label:"Ability",key:"v",pad:2},
+  {id:"order",label:"Wing order",key:"x",pad:11},
+  {id:"mine",label:"Drop mine",key:"b",pad:1},
+  {id:"tractor",label:"Tractor beam",key:"r",pad:10},
+  {id:"subsystem",label:"Subsystem target",key:"t",pad:8},
+  {id:"camera",label:"Camera distance",key:"c",pad:-1},
+  {id:"throttleUp",label:"Throttle up",key:"+",pad:-1},
+  {id:"throttleDown",label:"Throttle down",key:"-",pad:-1},
+  {id:"weapon1",label:"Weapon 1",key:"1",pad:-1},
+  {id:"weapon2",label:"Weapon 2",key:"2",pad:-1},
+  {id:"weapon3",label:"Weapon 3",key:"3",pad:-1},
+  {id:"weapon4",label:"Weapon 4",key:"4",pad:-1},
+  {id:"pause",label:"Pause",key:"escape",pad:9}
+];
+var MP_PAD_NAMES=["A","B","X","Y","LB","RB","LT","RT","Back","Start",
+  "L3","R3","D-pad ↑","D-pad ↓","D-pad ←","D-pad →","Guide"];
+var MP_PAD={connected:false,id:"",buttons:[],values:[],prev:[],
+  steerX:0,steerY:0,statusT:0,uiDir:"",uiRepeatAt:0};
+var mpCapture=null;
+function mpAction(id){
+  if(!MP_ACTIONS)return null;
+  for(var i=0;i<MP_ACTIONS.length;i++)
+    if(MP_ACTIONS[i].id===id)return MP_ACTIONS[i];
+  return null;
+}
+function mpBind(id){
+  var a=mpAction(id);
+  if(!a)return{key:"",pad:-1};
+  var saved=progress.settings&&progress.settings.bindings?
+    progress.settings.bindings[id]:null;
+  return {key:saved&&saved.key?saved.key:a.key,
+    pad:saved&&saved.pad!==undefined&&saved.pad!==null?saved.pad:a.pad,
+    alt:a.alt||""};
+}
+function mpSetBind(id,kind,value){
+  if(!progress.settings.bindings)progress.settings.bindings={};
+  var cur=mpBind(id);
+  if(kind==="key")cur.key=value; else cur.pad=value;
+  progress.settings.bindings[id]={key:cur.key,pad:cur.pad};
+  saveProgress();
+  var a=mpAction(id);
+  if(typeof qwAnnounce==="function")
+    qwAnnounce((a?a.label:id)+" bound to "+
+      (kind==="key"?mpKeyName(value):mpPadName(value))+".");
+}
+function mpKeyName(k){
+  if(!k)return "—";
+  if(k===" ")return "Space";
+  if(k==="escape")return "Esc";
+  if(k.indexOf("arrow")===0)return "Arrow "+k.slice(5);
+  return k.length===1?k.toUpperCase():
+    k.charAt(0).toUpperCase()+k.slice(1);
+}
+function mpPadName(i){
+  return i===undefined||i===null||i<0?"—":
+    "Pad "+i+" · "+(MP_PAD_NAMES[i]||("Button "+i));
+}
+function mpPadPressed(i){
+  if(i===undefined||i===null||i<0||!MP_PAD.connected)return false;
+  return !!MP_PAD.buttons[i]||(MP_PAD.values[i]||0)>0.35;
+}
+function mpHeld(id){
+  if(!MP_ACTIONS)return false;
+  var b=mpBind(id);
+  if(b.key&&input.keys[b.key])return true;
+  if(b.alt&&input.keys[b.alt])return true;
+  return mpPadPressed(b.pad);
+}
+function mpSteerKeys(){
+  var x=0,y=0;
+  if(mpHeld("steerLeft"))x-=1;
+  if(mpHeld("steerRight"))x+=1;
+  if(mpHeld("pitchUp"))y-=1;
+  if(mpHeld("pitchDown"))y+=1;
+  x+=MP_PAD.steerX; y+=MP_PAD.steerY;
+  return [clamp(x,-1,1),clamp(y,-1,1)];
+}
+function mpDoAction(id){
+  initAudio();
+  if(id==="pause"){
+    if(mode==="battle")pauseGame(true);
+    else if(mode==="paused")pauseGame(false);
+    return;
+  }
+  if(mode!=="battle"||!player||!player.alive)return;
+  if(id==="missile")tryPlayerMissiles();
+  else if(id==="missileType")cycleMissileType();
+  else if(id==="roll")tryRoll(player);
+  else if(id==="flare"&&typeof tryFlare==="function")tryFlare(player);
+  else if(id==="ability"&&typeof useAbility==="function")useAbility(player);
+  else if(id==="order"&&typeof cycleWingOrder==="function")cycleWingOrder();
+  else if(id==="mine"&&typeof dropMine==="function")dropMine(player);
+  else if(id==="tractor"&&typeof toggleTractor==="function")toggleTractor();
+  else if(id==="subsystem"&&typeof cycleSubsystem==="function")
+    cycleSubsystem();
+  else if(id==="camera")cycleCamera();
+  else if(id==="throttleUp")
+    setThrottle(input.throttle+0.05*(progress.settings.thrSens||1));
+  else if(id==="throttleDown")
+    setThrottle(input.throttle-0.05*(progress.settings.thrSens||1));
+  else if(id.indexOf("weapon")===0){
+    player.weaponIdx=+id.slice(6)-1; updateWeaponTag(); SFX.ui();
+  }
+}
+function mpPadStatusText(){
+  if(!navigator.getGamepads)
+    return "Gamepad API unavailable in this browser — touch, keyboard "+
+      "and mouse still work.";
+  if(!MP_PAD.connected)
+    return "No gamepad connected — connect one and press any button. "+
+      "Left stick steers, right stick throttles, RT fires, LT boosts.";
+  return "Gamepad connected: "+MP_PAD.id+
+    " · left stick steer · right stick throttle · RT fire · LT boost · "+
+    "dpad/A/B navigate menus.";
+}
+function mpSettingsHTML(){
+  if(!MP_ACTIONS)return "";
+  var st=progress.settings;
+  var rows=MP_ACTIONS.map(function(a){
+    var b=mpBind(a.id);
+    return '<div class="mpBindRow"><span>'+a.label+
+      (a.alt?'<small>arrows always steer too</small>':"")+'</span>'+
+      '<button type="button" data-mp-key="'+a.id+'" aria-label="Rebind '+
+      a.label+' keyboard key">'+escHtml(mpKeyName(b.key))+'</button>'+
+      '<button type="button" data-mp-pad="'+a.id+'" aria-label="Rebind '+
+      a.label+' gamepad button">'+escHtml(mpPadName(b.pad))+'</button></div>';
+  }).join("");
+  return '<div class="upgDivider">Gamepad &amp; remapping</div>'+
+    '<p class="saveNote" id="mpPadStatus">'+escHtml(mpPadStatusText())+'</p>'+
+    '<div class="setRow"><span>Gamepad deadzone<small>Radial stick '+
+    'deadzone — raise it if the ship drifts hands-off</small></span>'+
+    '<span><input type="range" data-mp-deadzone min="0.05" max="0.4" '+
+    'step="0.01" value="'+(st.padDeadzone||0.18)+
+    '" aria-label="Gamepad deadzone"> <b id="mpDeadzoneVal">'+
+    Math.round((st.padDeadzone||0.18)*100)+'%</b></span></div>'+
+    '<p class="saveNote">Tap a key or pad button, then press the new '+
+    'input (Esc cancels). Touch buttons, keyboard, mouse (hold on the '+
+    'battle view to fire) and gamepad all drive the same actions.</p>'+
+    rows+
+    '<div class="saveBtnRow"><button type="button" id="mpBindReset">'+
+    'RESET BINDINGS</button>'+
+    '<button type="button" id="mpInstallBtn">'+
+    escHtml(mpInstallLabel())+'</button></div>'+
+    '<p class="saveNote" id="mpBindStatus"></p>';
+}
+function mpWireSettings(el){
+  if(!MP_ACTIONS||!el)return;
+  Array.prototype.forEach.call(el.querySelectorAll("[data-mp-key]"),
+    function(b){
+      b.addEventListener("click",function(){
+        initAudio(); SFX.ui();
+        mpCapture={kind:"key",id:b.getAttribute("data-mp-key"),
+          until:performance.now()+8000};
+        b.textContent="PRESS KEY…";
+        var s=$("mpBindStatus");
+        if(s)s.textContent="Press a key for "+
+          (mpAction(mpCapture.id)||{}).label+" (Esc cancels).";
+      });
+    });
+  Array.prototype.forEach.call(el.querySelectorAll("[data-mp-pad]"),
+    function(b){
+      b.addEventListener("click",function(){
+        initAudio(); SFX.ui();
+        mpCapture={kind:"pad",id:b.getAttribute("data-mp-pad"),
+          until:performance.now()+8000};
+        b.textContent="PRESS PAD BUTTON…";
+        var s=$("mpBindStatus");
+        if(s)s.textContent=MP_PAD.connected?
+          "Press a gamepad button for "+
+            (mpAction(mpCapture.id)||{}).label+".":
+          "No gamepad connected yet — connect one, then press a button.";
+      });
+    });
+  var dz=el.querySelector("[data-mp-deadzone]");
+  if(dz)dz.addEventListener("input",function(){
+    progress.settings.padDeadzone=parseFloat(dz.value);
+    var lab=$("mpDeadzoneVal");
+    if(lab)lab.textContent=Math.round(dz.value*100)+"%";
+    saveProgress();
+  });
+  var reset=$("mpBindReset");
+  if(reset)reset.addEventListener("click",function(){
+    initAudio(); SFX.ui();
+    progress.settings.bindings=null; saveProgress();
+    buildSettingsPane();
+    var s=$("mpBindStatus");
+    if(s)s.textContent="Bindings reset to defaults.";
+  });
+  var inst=$("mpInstallBtn");
+  if(inst)inst.addEventListener("click",function(){mpInstall();});
+}
+function mpUiFocusables(){
+  var roots=[];
+  ["hangar","endOverlay","pauseOverlay","coachOverlay"].forEach(function(id){
+    var el=$(id);
+    if(el&&!el.classList.contains("hidden"))roots.push(el);
+  });
+  var out=[];
+  roots.forEach(function(r){
+    Array.prototype.forEach.call(
+      r.querySelectorAll("button:not(:disabled),input,select,textarea"),
+      function(el){
+        if(el.offsetParent!==null)out.push(el);
+      });
+  });
+  return out;
+}
+function mpUiMove(dir){
+  var els=mpUiFocusables();
+  if(!els.length)return;
+  var cur=document.activeElement;
+  if(els.indexOf(cur)<0){
+    var first=$("launchBtn")&&els.indexOf($("launchBtn"))>=0?
+      $("launchBtn"):els[0];
+    first.focus(); return;
+  }
+  var r=cur.getBoundingClientRect();
+  var cx=r.left+r.width/2,cy=r.top+r.height/2;
+  var best=null,bestScore=1e18;
+  els.forEach(function(el){
+    if(el===cur)return;
+    var q=el.getBoundingClientRect();
+    var dx=(q.left+q.width/2)-cx,dy=(q.top+q.height/2)-cy;
+    var along=dir==="left"?-dx:dir==="right"?dx:dir==="up"?-dy:dy;
+    if(along<=4)return;
+    var across=(dir==="left"||dir==="right")?Math.abs(dy):Math.abs(dx);
+    var score=along+across*2.2;
+    if(score<bestScore){bestScore=score;best=el;}
+  });
+  if(best){best.focus(); SFX.ui();}
+}
+function mpUiTabCycle(step){
+  var tabs=Array.prototype.slice.call(
+    document.querySelectorAll("#hangarTabs button[data-tab]"));
+  if(!tabs.length)return;
+  var i=0;
+  tabs.forEach(function(t,j){if(t.classList.contains("sel"))i=j;});
+  var n=tabs[(i+step+tabs.length)%tabs.length];
+  n.focus(); n.click();
+}
+function mpPollPad(dt,now){
+  if(mpCapture&&now>mpCapture.until){
+    mpCapture=null; buildSettingsPane();
+  }
+  if(!navigator.getGamepads)return;
+  var pads=navigator.getGamepads(),pad=null;
+  for(var i=0;i<pads.length;i++)
+    if(pads[i]&&pads[i].connected){pad=pads[i];break;}
+  if(!pad){
+    if(MP_PAD.connected){
+      MP_PAD.connected=false; MP_PAD.steerX=0; MP_PAD.steerY=0;
+      MP_PAD.buttons=[]; MP_PAD.values=[];
+    }
+    return;
+  }
+  MP_PAD.connected=true;
+  MP_PAD.id=String(pad.id||"Gamepad").slice(0,64);
+  var prev=MP_PAD.prev.slice();
+  MP_PAD.buttons=pad.buttons.map(function(b){return !!b.pressed;});
+  MP_PAD.values=pad.buttons.map(function(b){return b.value||0;});
+  function edge(i){return MP_PAD.buttons[i]&&!prev[i];}
+  /* binding capture */
+  if(mpCapture&&mpCapture.kind==="pad"){
+    for(var bi=0;bi<MP_PAD.buttons.length;bi++){
+      if(edge(bi)){
+        mpSetBind(mpCapture.id,"pad",bi);
+        mpCapture=null; buildSettingsPane();
+        MP_PAD.prev=MP_PAD.buttons.slice();
+        return;
+      }
+    }
+  }
+  /* sticks with radial deadzone */
+  var dz=progress.settings.padDeadzone||0.18;
+  var ax=pad.axes[0]||0,ay=pad.axes[1]||0;
+  var mag=Math.sqrt(ax*ax+ay*ay);
+  if(mag<dz){MP_PAD.steerX=0;MP_PAD.steerY=0;}
+  else{
+    var scaled=Math.min(1,(mag-dz)/(1-dz))/mag;
+    MP_PAD.steerX=ax*scaled; MP_PAD.steerY=ay*scaled;
+  }
+  if(mode==="battle"&&player&&player.alive){
+    var ry=pad.axes[3]||0;
+    if(Math.abs(ry)>dz)
+      setThrottle(input.throttle-ry*dt*0.85);
+    /* discrete battle actions on button edges */
+    MP_ACTIONS.forEach(function(a){
+      if(a.held)return;
+      var b=mpBind(a.id);
+      if(b.pad>=0&&edge(b.pad))mpDoAction(a.id);
+    });
+  }else{
+    /* menu navigation parity */
+    if(edge(9)&&mode==="paused")pauseGame(false);
+    else{
+      var dir=edge(14)?"left":edge(15)?"right":
+        edge(12)?"up":edge(13)?"down":"";
+      if(!dir&&(Math.abs(MP_PAD.steerX)>0.65||
+          Math.abs(MP_PAD.steerY)>0.65)){
+        dir=Math.abs(MP_PAD.steerX)>Math.abs(MP_PAD.steerY)?
+          (MP_PAD.steerX<0?"left":"right"):
+          (MP_PAD.steerY<0?"up":"down");
+        if(dir===MP_PAD.uiDir&&now<MP_PAD.uiRepeatAt)dir="";
+        else MP_PAD.uiRepeatAt=now+240;
+      }
+      if(!dir)MP_PAD.uiDir="";
+      else{MP_PAD.uiDir=dir; mpUiMove(dir);}
+      if(edge(0)){
+        var cur=document.activeElement;
+        if(cur&&cur.tagName==="BUTTON"){initAudio(); cur.click();}
+        else mpUiMove("right");
+      }
+      if(edge(1)){
+        initAudio();
+        if(mode==="paused")pauseGame(false);
+        else if(typeof navBack==="function")navBack();
+      }
+      if(mode==="hangar"&&edge(4))mpUiTabCycle(-1);
+      if(mode==="hangar"&&edge(5))mpUiTabCycle(1);
+    }
+  }
+  MP_PAD.prev=MP_PAD.buttons.slice();
+  if(now-MP_PAD.statusT>600){
+    MP_PAD.statusT=now;
+    var s=$("mpPadStatus");
+    if(s&&document.contains(s))s.textContent=mpPadStatusText();
+  }
+}
+
+/* ---------- 12. PWA within Space hosting limits ----------
+   Manifest + meta + icons ship under assets/ (the only served paths
+   besides index.html). A service worker cannot be registered for the
+   game page from here: an SW under assets/ is scoped to assets/ and
+   cannot control the page above it, and only index.html + assets/
+   are served, so no root-scope SW file can be placed. That limit is
+   stated in diagnostics; offline play after first load works
+   in-session except PvP/fonts, but a cold offline launch is not
+   promised. Install prompt is captured when the browser offers it. */
+var MP_PWA={prompt:null,installed:false};
+function mpInstallLabel(){
+  if(MP_PWA.installed||
+     (window.matchMedia&&
+      window.matchMedia("(display-mode: standalone)").matches)||
+     window.navigator.standalone)
+    return "INSTALLED / STANDALONE";
+  return MP_PWA.deferred?"INSTALL APP":"INSTALL — BROWSER MENU";
+}
+function mpInstall(){
+  initAudio(); SFX.ui();
+  var s=$("mpBindStatus");
+  if(MP_PWA.deferred){
+    var deferred=MP_PWA.deferred;
+    deferred["prompt"]();
+    deferred.userChoice.then(function(choice){
+      if(s)s.textContent=choice&&choice.outcome==="accepted"?
+        "Install accepted — StarCombat will appear on your home screen.":
+        "Install dismissed — you can install later from the browser menu.";
+      MP_PWA.deferred=null;
+      var b=$("mpInstallBtn");
+      if(b)b.textContent=mpInstallLabel();
+    }).catch(function(e){auditLog("SC-MP-INSTALL","pwa",e);});
+  }else if(s){
+    s.textContent="No install prompt offered here yet — use the "+
+      "browser menu (Add to Home screen / Install app). Inside the "+
+      "Muse Space shell, installation is the shell's call.";
+  }
+}
+function mpPwaDiagText(){
+  var standalone=!!((window.matchMedia&&
+    window.matchMedia("(display-mode: standalone)").matches)||
+    window.navigator.standalone);
+  var manifest=document.querySelector('link[rel="manifest"]');
+  return "PWA: manifest "+(manifest?manifest.getAttribute("href"):
+    "missing")+" · display-mode "+(standalone?"standalone":"browser")+
+    " · install prompt "+(MP_PWA.deferred?"available":
+      MP_PWA.installed?"installed":"not offered by this browser/shell")+
+    ". Service worker: not registered — Space hosting serves only "+
+    "index.html + assets/, and a worker under assets/ would be scoped "+
+    "to assets/ and could not control the game page, so offline "+
+    "cold-launch is not promised. After first load the game runs "+
+    "in-session without network except PvP and web fonts.";
+}
+function mpDiagHTML(){
+  if(!MP_ACTIONS)return "";
+  var caps=mpFxCaps();
+  var snap=mpStoredSnapshot();
+  return '<p class="ptitle">Medium phase 7–12</p>'+
+    '<p class="saveNote">Ships: '+escHtml(mpShipBudgetText())+
+    '. Falcon baked mesh/PBR untouched; procedural fallback preserved; '+
+    'role detail drops by screen size before silhouette parts.</p>'+
+    '<p class="saveNote">'+escHtml(mpTexDiagText())+'</p>'+
+    '<p class="saveNote">Combat feel: ◇ shield / ✕ hull / ✕✕ heavy / '+
+    '★ kill shape cues with damage numbers, shield sector callouts, '+
+    'missile bearing + distance + ETA warning, gun-charge anticipation '+
+    'bar. Concurrent effect caps on this tier: sparks '+caps.spark+
+    ', smoke '+caps.smoke+', flashes '+caps.flash+', flipbooks '+
+    caps.flip+' (small effects shed first, big ones always play).</p>'+
+    '<p class="saveNote">Host departure: snapshot-stall watchdog '+
+    '(banner at 2.5s, clean forfeit end at 9s), stored snapshot '+
+    (snap?("Blue "+snap.score[0]+" – "+snap.score[1]+" Red, "+
+      new Date(snap.at).toLocaleTimeString()):"none yet")+
+    ', rejoin/host-rematch panel on departure. No silent desync; '+
+    'host migration needs a server and is not faked.</p>'+
+    '<p class="saveNote">'+escHtml(mpPadStatusText())+
+    ' Bindings live in Settings → Gamepad &amp; remapping.</p>'+
+    '<p class="saveNote">'+escHtml(mpPwaDiagText())+'</p>';
+}
+
+/* ---------- init: DOM, wraps, listeners, tick ---------- */
+(function mpInit(){
+  /* combat HUD elements */
+  var hud=$("hud");
+  if(hud&&!$("mpHit")){
+    var hit=document.createElement("div"); hit.id="mpHit";
+    hit.setAttribute("aria-hidden","true"); hud.appendChild(hit);
+    var sd=document.createElement("div"); sd.id="mpShieldDir";
+    sd.setAttribute("role","status"); hud.appendChild(sd);
+    var mw=document.createElement("div"); mw.id="mpMissileWarn";
+    mw.setAttribute("role","alert"); hud.appendChild(mw);
+    var kill=document.createElement("div"); kill.id="mpKill";
+    kill.setAttribute("role","status"); hud.appendChild(kill);
+    var charge=document.createElement("div"); charge.id="mpCharge";
+    charge.setAttribute("aria-hidden","true");
+    charge.innerHTML="<i></i><span></span>"; hud.appendChild(charge);
+    var desync=document.createElement("div"); desync.id="mpDesync";
+    desync.setAttribute("role","alert"); hud.appendChild(desync);
+  }
+  /* host-departure panel */
+  var stage=$("stage")||document.body;
+  if(!$("mpDeparture")){
+    var panel=document.createElement("div");
+    panel.id="mpDeparture"; panel.className="hidden";
+    panel.setAttribute("role","dialog");
+    panel.setAttribute("aria-modal","true");
+    panel.setAttribute("aria-label","Host departed");
+    panel.innerHTML='<div class="coachCard panel">'+
+      '<p class="ptitle">Online PvP</p><h2>HOST DEPARTED</h2>'+
+      '<p class="coachStep" id="mpDepartureBody"></p>'+
+      '<div class="coachBtns">'+
+      '<button type="button" class="bigBtn" id="mpRejoinBtn">REJOIN</button>'+
+      '<button type="button" class="bigBtn" id="mpHostRematchBtn">'+
+      'HOST REMATCH</button>'+
+      '<button type="button" class="ghostBtn" id="mpDepartureHangarBtn">'+
+      'RETURN TO HANGAR</button></div></div>';
+    stage.appendChild(panel);
+    $("mpRejoinBtn").addEventListener("click",function(){
+      mpDepartureGo("rejoin");});
+    $("mpHostRematchBtn").addEventListener("click",function(){
+      mpDepartureGo("host");});
+    $("mpDepartureHangarBtn").addEventListener("click",function(){
+      mpDepartureGo("hangar");});
+  }
+  /* 7: wrap ship build + visuals LOD */
+  var origMakeShip=makeShip;
+  makeShip=function(def,team,opts){
+    return mpRolePass(origMakeShip(def,team,opts),def);
+  };
+  if(typeof previewShip!=="undefined"&&previewShip)
+    mpRolePass(previewShip,SHIPS[sel.ship]);
+  var origUpdateShipVisuals=updateShipVisuals;
+  updateShipVisuals=function(mesh,bank,boosting,dt,phase){
+    origUpdateShipVisuals(mesh,bank,boosting,dt,phase);
+    var u=mesh.userData;
+    if(u&&u.mpRole){
+      var frac=screenHeightFrac(mesh.position,(u.span||15)*0.5);
+      var near=u.isPreview||frac>(gfxMode==="saver"?0.09:
+        (gfxMode==="balanced"||gfxMode==="sustainable")?0.05:0.028);
+      u.mpRole.group.visible=u.isPreview||frac>0.012;
+      u.mpRole.group.children.forEach(function(c){
+        c.visible=near||!!c.userData.mpFar;});
+    }
+  };
+  /* 9: wrap damage + effect pools with caps */
+  var origDamage=damage;
+  damage=function(target,amount,attacker,atPoint){
+    var hp0=target?target.hp:0,sh0=target?target.shield:0;
+    var r=origDamage.apply(this,arguments);
+    try{
+      if(target&&mode==="battle"){
+        var dealt=(hp0+sh0)-(target.hp+target.shield);
+        if(dealt>0.5){
+          if(attacker&&attacker.isPlayer)
+            mpShowHit(dealt,!target.alive?"kill":
+              (target.hp>=hp0-0.01?"shield":"hull"));
+          if(target.isPlayer)
+            mpShowShieldDir(attacker,target,dealt,
+              sh0>0&&target.hp>=hp0-0.01);
+        }
+      }
+    }catch(e){auditLog("SC-MP-DAMAGE","combat",e);}
+    return r;
+  };
+  var origExplode=explodeFX,origSmoke=smokeFX,
+      origFlash=flashFX,origFlip=flipbookFX;
+  explodeFX=function(at,color,scale,spread){
+    if(scale<1.05&&mpPoolActive(sparkPool)>=mpFxCaps().spark)return;
+    return origExplode(at,color,scale,spread);
+  };
+  smokeFX=function(at,color,scale,spread){
+    if(scale<1.2&&mpPoolActive(smokePool)>=mpFxCaps().smoke)return;
+    return origSmoke(at,color,scale,spread);
+  };
+  flashFX=function(at,color,size,dur){
+    if(size<40&&mpPoolActive(flashes)>=mpFxCaps().flash)return;
+    return origFlash(at,color,size,dur);
+  };
+  flipbookFX=function(at,color,size,dur){
+    if(mpPoolActive(flipPool)>=mpFxCaps().flip)return;
+    return origFlip(at,color,size,dur);
+  };
+  /* 10: wrap snapshot + peer message + peer drop */
+  var origApplySnapshot=netApplySnapshot;
+  netApplySnapshot=function(msg){
+    var hits0=typeof stats!=="undefined"&&stats?stats.hits:0;
+    var dmg0=typeof stats!=="undefined"&&stats?stats.damage:0;
+    var tot0=player?player.hp+player.shield:0;
+    var sh0=player?player.shield:0;
+    var r=origApplySnapshot(msg);
+    var now=performance.now();
+    MP_NET.lastSnapAt=now; MP_NET.stallShown=false;
+    if(now-MP_NET.lastSnapSave>1000){
+      MP_NET.lastSnapSave=now; mpStoreSnapshot(msg);
+    }
+    try{
+      if(mode==="battle"&&stats&&stats.hits>hits0)
+        mpShowHit(Math.max(1,stats.damage-dmg0),"hull");
+      if(mode==="battle"&&player&&player.alive){
+        var lost=tot0-(player.hp+player.shield);
+        if(lost>1.5)mpShowShieldDir(null,player,lost,
+          sh0>0&&player.shield<sh0&&player.hp>=tot0-sh0-0.01);
+      }
+    }catch(e){auditLog("SC-MP-SNAPFX","combat",e);}
+    return r;
+  };
+  var origOnPeerMessage=netOnPeerMessage;
+  netOnPeerMessage=function(peer,data){
+    var depart=null;
+    try{
+      if(NET.role==="guest"&&NET.inMatch&&mode==="battle"&&
+         typeof data==="string"&&data.length<65536){
+        var t=JSON.parse(data).t;
+        if(t==="hostLeft"||t==="lobbyClosed")
+          depart={why:"Host left the match",info:mpCaptureLobbyInfo()};
+      }
+    }catch(e){/* original handler validates */}
+    var r=origOnPeerMessage(peer,data);
+    if(depart)mpShowDeparture(depart.why,depart.info);
+    return r;
+  };
+  var origPeerDropped=netPeerDropped;
+  netPeerDropped=function(peer,why){
+    var depart=null,hostNote=false;
+    if(NET.role==="guest"&&NET.inMatch&&mode==="battle"&&
+       NET.peers[peer.id])
+      depart={why:"Host connection "+why,info:mpCaptureLobbyInfo()};
+    if(NET.role==="host"&&NET.inMatch&&mode==="battle"&&
+       NET.peers[peer.id])hostNote=true;
+    var r=origPeerDropped(peer,why);
+    if(depart)mpShowDeparture(depart.why,depart.info);
+    if(hostNote&&typeof qwAnnounce==="function")
+      qwAnnounce("Pilot disconnected. AI took over their slot; "+
+        "the match continues.");
+    return r;
+  };
+  /* benchmark report gains medium-phase diagnostics */
+  var origBenchReport=qwBenchReport;
+  qwBenchReport=function(){
+    var r=origBenchReport();
+    r.medium={texture:mpTexProbe(),
+      decodedFalconMB:mpDecodedFalconMB(),
+      textureFormat:mpTexFormatFor("albedo"),
+      shipBudgets:MP_SHIP_BUDGET,fxCaps:mpFxCaps(),
+      gamepad:{connected:MP_PAD.connected,id:MP_PAD.id||null},
+      bindings:progress.settings.bindings||{},
+      pwa:{standalone:!!((window.matchMedia&&
+        window.matchMedia("(display-mode: standalone)").matches)||
+        window.navigator.standalone),
+        installPrompt:!!MP_PWA.deferred,serviceWorker:"not registered — "+
+        "Space hosting scope limit (see diagnostics)"},
+      lastPvpSnapshot:mpStoredSnapshot()};
+    return r;
+  };
+  /* 11: keyboard capture/remap (capture phase, before legacy handler) */
+  document.addEventListener("keydown",function(e){
+    var tag=e.target&&e.target.tagName;
+    if(tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT")return;
+    var k=e.key.toLowerCase();
+    if(mpCapture&&mpCapture.kind==="key"){
+      e.preventDefault(); e.stopPropagation();
+      if(k!=="escape")mpSetBind(mpCapture.id,"key",k);
+      mpCapture=null; buildSettingsPane();
+      return;
+    }
+    if(mode!=="battle"&&mode!=="paused")return;
+    for(var i=0;i<MP_ACTIONS.length;i++){
+      var a=MP_ACTIONS[i],b=mpBind(a.id);
+      if(b.key===k&&b.key!==a.key){
+        if(a.held){input.keys[k]=true; e.stopPropagation();}
+        else{
+          e.preventDefault(); e.stopPropagation();
+          if(!e.repeat)mpDoAction(a.id);
+        }
+        return;
+      }
+    }
+    for(var j=0;j<MP_ACTIONS.length;j++){
+      var a2=MP_ACTIONS[j];
+      if(a2.key===k&&mpBind(a2.id).key!==k){
+        /* default remapped away: legacy handler must not fire it */
+        e.stopPropagation();
+        return;
+      }
+    }
+  },true);
+  /* mouse parity: hold on the battle view to fire */
+  if(typeof canvas!=="undefined"&&canvas){
+    canvas.addEventListener("pointerdown",function(e){
+      if(e.pointerType==="mouse"&&mode==="battle")input.fire=true;
+    });
+    window.addEventListener("pointerup",function(e){
+      if(e.pointerType==="mouse")input.fire=false;
+    });
+  }
+  window.addEventListener("gamepadconnected",function(e){
+    MP_PAD.connected=true;
+    MP_PAD.id=String(e.gamepad.id||"Gamepad").slice(0,64);
+    showToast("GAMEPAD CONNECTED");
+    if(typeof qwAnnounce==="function")
+      qwAnnounce("Gamepad connected: "+MP_PAD.id);
+  });
+  window.addEventListener("gamepaddisconnected",function(){
+    MP_PAD.connected=false; MP_PAD.steerX=0; MP_PAD.steerY=0;
+    showToast("GAMEPAD DISCONNECTED");
+    if(typeof qwAnnounce==="function")
+      qwAnnounce("Gamepad disconnected.");
+  });
+  /* 12: install prompt capture */
+  window.addEventListener("beforeinstallprompt",function(e){
+    e.preventDefault();
+    MP_PWA.deferred=e;
+    var b=$("mpInstallBtn");
+    if(b)b.textContent=mpInstallLabel();
+  });
+  window.addEventListener("appinstalled",function(){
+    MP_PWA.installed=true; MP_PWA.deferred=null;
+    var b=$("mpInstallBtn");
+    if(b)b.textContent=mpInstallLabel();
+  });
+  try{buildSettingsPane();}catch(e){auditLog("SC-MP-SETTINGS","settings",e);}
+  /* shared tick */
+  var lastT=performance.now();
+  function mpLoop(now){
+    var dt=Math.min(0.1,Math.max(0,(now-lastT)/1000));
+    lastT=now;
+    try{
+      mpPollPad(dt,now);
+      mpCombatTick(now);
+      mpNetTick(now);
+    }catch(e){auditLog("SC-MP-TICK","core",e);}
+    requestAnimationFrame(mpLoop);
+  }
+  requestAnimationFrame(mpLoop);
+})();
+
+
 /* ---- init ---- */
 (function auditInit(){
   /* 2. collapse side panels by default on phone width */
