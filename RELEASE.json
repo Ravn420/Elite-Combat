@@ -10,9 +10,9 @@
   },
   "export": {
     "exported_at": "2026-12-28T18:14:13.582172+11:00",
-    "git_commit": null,
+    "git_commit": "0f04c5bfd353dd3c68a58b7829a6209c467fa0f2",
     "source_ref": "main",
-    "export_notes": "Fresh Space export after audit-fix swarm build sc-2026.12.28-audit1. git_commit filled in follow-up commit."
+    "export_notes": "Fresh Space export build sc-2026.12.28-audit1 synced via GitHub web upload (SSH pack + API 413 on 5.7MB)."
   },
   "artifact": {
     "entrypoint": "index.html",
